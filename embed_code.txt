@@ -1,0 +1,8 @@
+Video URL:
+https://rozadedebhai.github.io/player/?list=https://raw.githubusercontent.com/rozadedebhai/e0b209c86a82bb95/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://rozadedebhai.github.io/player/?list=https://raw.githubusercontent.com/rozadedebhai/e0b209c86a82bb95/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (English): https://user-images.lasyhost.tech/subtitles/4772639f60377b00f34c27ddaf846f61.ass

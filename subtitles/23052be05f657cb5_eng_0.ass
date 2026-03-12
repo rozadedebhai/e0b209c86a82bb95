@@ -1,0 +1,630 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.43,0:00:11.26,Default,,0,0,0,,{\i1}[slow electronic music playing]{\i0}
+Dialogue: 0,0:00:14.31,0:00:15.39,Default,,0,0,0,,{\i1}[groans]{\i0}
+Dialogue: 0,0:00:16.26,0:00:18.09,Default,,0,0,0,,{\i1}Oh God.{\i0}
+Dialogue: 0,0:00:18.18,0:00:21.97,Default,,0,0,0,,{\i1}I can't believe I hooked up{\i0}\N{\i1}with a caterer at my mom's wedding.{\i0}
+Dialogue: 0,0:00:22.06,0:00:24.19,Default,,0,0,0,,{\i1}No, Reagan, you have worked hard.{\i0}
+Dialogue: 0,0:00:24.26,0:00:26.51,Default,,0,0,0,,{\i1}You have earned a fling{\i0}\N{\i1}with a random dude.{\i0}
+Dialogue: 0,0:00:26.60,0:00:28.56,Default,,0,0,0,,{\i1}[mysterious jazz music playing]{\i0}
+Dialogue: 0,0:00:31.72,0:00:33.30,Default,,0,0,0,,{\i1}Wait a second.{\i0}
+Dialogue: 0,0:00:33.81,0:00:36.48,Default,,0,0,0,,{\i1}[in British accent] The name{\i0}\N{\i1}is Masters, Rafe Masters.{\i0}
+Dialogue: 0,0:00:36.56,0:00:39.02,Default,,0,0,0,,{\i1}[drunkenly] Why are you saying{\i0}\N{\i1}your name backwards, weirdo?{\i0}
+Dialogue: 0,0:00:39.10,0:00:40.35,Default,,0,0,0,,{\i1}This guy's a weirdo.{\i0}
+Dialogue: 0,0:00:40.43,0:00:42.43,Default,,0,0,0,,{\i1}Two martinis, shaken, not stir--{\i0}
+Dialogue: 0,0:00:42.51,0:00:45.47,Default,,0,0,0,,{\i1}Fuck that!{\i0}\N{\i1}Let's do some fucking shots, bitch!{\i0}
+Dialogue: 0,0:00:47.31,0:00:48.14,Default,,0,0,0,,{\i1}[belches]{\i0}
+Dialogue: 0,0:00:48.22,0:00:49.97,Default,,0,0,0,,{\i1}-[all chanting] Reagan! Reagan!{\i0}\N{\i1}-[gulping]{\i0}
+Dialogue: 0,0:00:50.06,0:00:52.52,Default,,0,0,0,,{\i1}[spits, laughs]{\i0}
+Dialogue: 0,0:00:52.60,0:00:54.98,Default,,0,0,0,,{\i1}This one goes out{\i0}\N{\i1}to all the lovers in the crowd.{\i0}
+Dialogue: 0,0:00:55.06,0:00:55.89,Default,,0,0,0,,{\i1}[mic feedback]{\i0}
+Dialogue: 0,0:00:55.97,0:00:57.64,Default,,0,0,0,,{\i1}[both]{\i0}<span style="style2"> ♪ Baby ♪{\i0}
+Dialogue: 0,0:00:57.72,0:01:00.18,Default,,0,0,0,,{\i1}[smooching, moaning]{\i0}
+Dialogue: 0,0:01:00.26,0:01:01.14,Default,,0,0,0,,{\i1}[camera clicks]{\i0}
+Dialogue: 0,0:01:01.22,0:01:02.05,Default,,0,0,0,,{\i1}Oh no.{\i0}
+Dialogue: 0,0:01:02.14,0:01:02.97,Default,,0,0,0,,{\i1}Mmm.{\i0}
+Dialogue: 0,0:01:03.06,0:01:06.94,Default,,0,0,0,,{\i1}You may have apprehended those pirates,{\i0}\N{\i1}but I got the booty.{\i0}
+Dialogue: 0,0:01:07.01,0:01:09.26,Default,,0,0,0,,{\i1}-[shudders] Blech.{\i0}\N{\i1}-I'll make us an English breakfast.{\i0}
+Dialogue: 0,0:01:09.35,0:01:10.48,Default,,0,0,0,,{\i1}How do you take your beans?{\i0}
+Dialogue: 0,0:01:10.56,0:01:13.39,Default,,0,0,0,,{\i1}Yeah, my day is, uh, kind of packed.{\i0}
+Dialogue: 0,0:01:13.47,0:01:16.26,Default,,0,0,0,,{\i1}I've gotta topple{\i0}\N{\i1}some dictators after this.{\i0}
+Dialogue: 0,0:01:16.35,0:01:17.18,Default,,0,0,0,,{\i1}Oh shit!{\i0}
+Dialogue: 0,0:01:17.26,0:01:20.89,Default,,0,0,0,,{\i1}Funny, I don't remember{\i0}\N{\i1}ordering a wake-up call.{\i0}
+Dialogue: 0,0:01:20.97,0:01:23.64,Default,,0,0,0,,{\i1}-[action music playing]{\i0}\N{\i1}-[Rafe and henchmen grunting]{\i0}
+Dialogue: 0,0:01:24.64,0:01:26.52,Default,,0,0,0,,{\i1}-[grunting continues]{\i0}\N{\i1}-[gasps]{\i0}
+Dialogue: 0,0:01:27.89,0:01:28.93,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:01:31.10,0:01:31.93,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:01:32.43,0:01:33.43,Default,,0,0,0,,{\i1}[groans]{\i0}
+Dialogue: 0,0:01:33.51,0:01:34.34,Default,,0,0,0,,{\i1}[both grunting]{\i0}
+Dialogue: 0,0:01:34.43,0:01:36.10,Default,,0,0,0,,{\i1}Ugh. Smooth move, Reagan.{\i0}
+Dialogue: 0,0:01:36.18,0:01:39.14,Default,,0,0,0,,{\i1}Try to have a normal, boring fling{\i0}\N{\i1}and end up with a secret agent.{\i0}
+Dialogue: 0,0:01:40.26,0:01:41.14,Default,,0,0,0,,{\i1}-[grunts]{\i0}\N{\i1}-[gasps]{\i0}
+Dialogue: 0,0:01:43.89,0:01:44.72,Default,,0,0,0,,{\i1}[grunts]{\i0}
+Dialogue: 0,0:01:44.81,0:01:47.02,Default,,0,0,0,,{\i1}Well, this attack was over easy.{\i0}
+Dialogue: 0,0:01:47.10,0:01:48.68,Default,,0,0,0,,{\i1}[mysterious jazz music plays]{\i0}
+Dialogue: 0,0:01:48.76,0:01:51.51,Default,,0,0,0,,{\i1}Wait a second. {\i0}<span style="style2">You're{\i0}{\i1} walking out on {\i0}<span style="style2">me?{\i0}
+Dialogue: 0,0:01:51.60,0:01:53.77,Default,,0,0,0,,{\i1}Masters, Rafe Masters?{\i0}
+Dialogue: 0,0:01:53.85,0:01:57.52,Default,,0,0,0,,{\i1}[weakly] Yeah,{\i0}\N{\i1}this guy's a fucking legend. [grunts]{\i0}
+Dialogue: 0,0:01:57.60,0:01:59.48,Default,,0,0,0,,{\i1}Super nice meeting you.{\i0}
+Dialogue: 0,0:01:59.56,0:02:01.89,Default,,0,0,0,,{\i1}We should totally do this again sometime.{\i0}
+Dialogue: 0,0:02:01.97,0:02:04.85,Default,,0,0,0,,{\i1}How about an unspecified time{\i0}\N{\i1}that never comes up?{\i0}
+Dialogue: 0,0:02:04.93,0:02:05.97,Default,,0,0,0,,{\i1}Okay, bye!{\i0}
+Dialogue: 0,0:02:07.72,0:02:09.18,Default,,0,0,0,,{\i1}[henchman screaming]{\i0}
+Dialogue: 0,0:02:10.76,0:02:12.18,Default,,0,0,0,,{\i1}Oh, my other shoe.{\i0}
+Dialogue: 0,0:02:13.06,0:02:14.02,Default,,0,0,0,,{\i1}Taxi.{\i0}
+Dialogue: 0,0:02:14.10,0:02:17.18,Default,,0,0,0,,{\i1}[electronic music playing]{\i0}
+Dialogue: 0,0:02:36.81,0:02:37.73,Default,,0,0,0,,{\i1}[door creaks]{\i0}
+Dialogue: 0,0:02:38.22,0:02:40.51,Default,,0,0,0,,{\i1}[playfully] Hey, Reagan.{\i0}
+Dialogue: 0,0:02:40.60,0:02:42.85,Default,,0,0,0,,{\i1}-[groans]{\i0}\N{\i1}-[Andre] Hey, girl. There she is.{\i0}
+Dialogue: 0,0:02:42.93,0:02:45.26,Default,,0,0,0,,{\i1}[Myc] You were{\i0}\N{\i1}fucking hilarious last night.{\i0}
+Dialogue: 0,0:02:45.35,0:02:49.14,Default,,0,0,0,,{\i1}I hereby bestow my title{\i0}\N{\i1}of office wildcard to you, Reagan.{\i0}
+Dialogue: 0,0:02:49.22,0:02:51.14,Default,,0,0,0,,{\i1}-So, how was it?{\i0}\N{\i1}-How was what?{\i0}
+Dialogue: 0,0:02:51.22,0:02:52.43,Default,,0,0,0,,{\i1}Oh, come on.{\i0}
+Dialogue: 0,0:02:52.51,0:02:53.80,Default,,0,0,0,,{\i1}We saw you making out…{\i0}
+Dialogue: 0,0:02:53.89,0:02:56.89,Default,,0,0,0,,{\i1}[in British accent]{\i0}\N{\i1}…with {\i0}<span style="style2">the{\i0}{\i1} Masters, Rafe Masters.{\i0}
+Dialogue: 0,0:02:56.97,0:02:58.43,Default,,0,0,0,,{\i1}Please stop saying it like that.{\i0}
+Dialogue: 0,0:02:58.51,0:03:01.68,Default,,0,0,0,,{\i1}We need to know everything.{\i0}\N{\i1}What's his pube situation?{\i0}
+Dialogue: 0,0:03:01.76,0:03:03.59,Default,,0,0,0,,{\i1}[Myc] Do his condoms{\i0}\N{\i1}look like little tuxedos?{\i0}
+Dialogue: 0,0:03:03.68,0:03:07.51,Default,,0,0,0,,{\i1}What happens in the bedroom{\i0}\N{\i1}is nobody's business except Congress.{\i0}
+Dialogue: 0,0:03:07.60,0:03:09.89,Default,,0,0,0,,{\i1}But in this case, I'll allow it.{\i0}\N{\i1}Dish, girl.{\i0}
+Dialogue: 0,0:03:09.97,0:03:11.55,Default,,0,0,0,,{\i1}Guys, there's not much to tell.{\i0}
+Dialogue: 0,0:03:11.64,0:03:15.47,Default,,0,0,0,,{\i1}Forgettable sex,{\i0}\N{\i1}only five or six casualties, a fling.{\i0}
+Dialogue: 0,0:03:15.56,0:03:18.39,Default,,0,0,0,,{\i1}Ugh, I've always wanted to be a superspy.{\i0}
+Dialogue: 0,0:03:18.47,0:03:20.68,Default,,0,0,0,,{\i1}I used to watch all the James Bond movies.{\i0}
+Dialogue: 0,0:03:20.76,0:03:22.34,Default,,0,0,0,,{\i1}I even had a secret identity.{\i0}
+Dialogue: 0,0:03:22.43,0:03:25.76,Default,,0,0,0,,{\i1}In public, my parents would tell people{\i0}\N{\i1}I was someone else's kid.{\i0}
+Dialogue: 0,0:03:26.60,0:03:27.68,Default,,0,0,0,,{\i1}[Myc] Yeesh.{\i0}
+Dialogue: 0,0:03:27.76,0:03:31.26,Default,,0,0,0,,{\i1}Brett's repressed trauma aside,{\i0}\N{\i1}it was just a one-night thing.{\i0}
+Dialogue: 0,0:03:31.35,0:03:33.35,Default,,0,0,0,,{\i1}I… I'll probably never even see{\i0}\N{\i1}the guy again.{\i0}
+Dialogue: 0,0:03:33.43,0:03:35.39,Default,,0,0,0,,{\i1}-[door creaks]{\i0}\N{\i1}-[mysterious jazz music plays]{\i0}
+Dialogue: 0,0:03:35.47,0:03:37.01,Default,,0,0,0,,{\i1}Well, hello, all.{\i0}
+Dialogue: 0,0:03:37.10,0:03:38.31,Default,,0,0,0,,{\i1}[both] Holy shit.{\i0}
+Dialogue: 0,0:03:38.39,0:03:40.89,Default,,0,0,0,,{\i1}Team, I'm not sure{\i0}\N{\i1}if you remember Agent Masters,{\i0}
+Dialogue: 0,0:03:40.97,0:03:43.55,Default,,0,0,0,,{\i1}but seeing as he really saved our bums{\i0}
+Dialogue: 0,0:03:43.64,0:03:46.35,Default,,0,0,0,,{\i1}during that whole{\i0}\N{\i1}flat-Earth pirate situation…{\i0}
+Dialogue: 0,0:03:46.43,0:03:47.26,Default,,0,0,0,,{\i1}That was me.{\i0}
+Dialogue: 0,0:03:47.35,0:03:49.73,Default,,0,0,0,,{\i1}I made an explosive{\i0}\N{\i1}out of an Amazon Alexa.{\i0}
+Dialogue: 0,0:03:49.81,0:03:52.73,Default,,0,0,0,,{\i1}…we're going to be helping him out{\i0}\N{\i1}with an MI6 mission,{\i0}
+Dialogue: 0,0:03:52.81,0:03:55.44,Default,,0,0,0,,{\i1}stopping his evil nemesis,{\i0}\N{\i1}Dr. SkullFinger,{\i0}
+Dialogue: 0,0:03:55.51,0:03:57.76,Default,,0,0,0,,{\i1}who, by the way,{\i0}\N{\i1}currently resides in a gorgeous{\i0}
+Dialogue: 0,0:03:57.85,0:04:02.35,Default,,0,0,0,,{\i1}seven-bedroom, eight-bathroom lair{\i0}\N{\i1}with 360 ocean views…{\i0}
+Dialogue: 0,0:04:02.43,0:04:03.31,Default,,0,0,0,,{\i1}Scoundrel.{\i0}
+Dialogue: 0,0:04:03.39,0:04:05.97,Default,,0,0,0,,{\i1}…from unleashing{\i0}\N{\i1}a powerful mind-control device{\i0}
+Dialogue: 0,0:04:06.06,0:04:06.89,Default,,0,0,0,,{\i1}on the populace.{\i0}
+Dialogue: 0,0:04:06.97,0:04:09.39,Default,,0,0,0,,{\i1}But we use mind control all the time.{\i0}
+Dialogue: 0,0:04:09.47,0:04:10.68,Default,,0,0,0,,{\i1}Like our memory erasers.{\i0}
+Dialogue: 0,0:04:10.76,0:04:12.59,Default,,0,0,0,,{\i1}Just this week, I used one on myself{\i0}
+Dialogue: 0,0:04:12.68,0:04:15.35,Default,,0,0,0,,{\i1}to forget the ending of{\i0}<span style="style2"> Breaking Bad{\i0}\N{\i1}so I could rewatch it.{\i0}
+Dialogue: 0,0:04:15.43,0:04:17.39,Default,,0,0,0,,{\i1}[Myc] Walt dies, Jesse lives, big deal.{\i0}
+Dialogue: 0,0:04:17.47,0:04:18.51,Default,,0,0,0,,{\i1}Goddamn it.{\i0}
+Dialogue: 0,0:04:19.01,0:04:21.84,Default,,0,0,0,,{\i1}But SkullFinger's device{\i0}\N{\i1}is far more powerful.{\i0}
+Dialogue: 0,0:04:21.93,0:04:24.35,Default,,0,0,0,,{\i1}This thing can wipe your whole mind clean.{\i0}
+Dialogue: 0,0:04:24.43,0:04:28.43,Default,,0,0,0,,{\i1}It's {\i0}<span style="style2">way{\i0}{\i1} more evil.{\i0}\N{\i1}So we have to eliminate the competition.{\i0}
+Dialogue: 0,0:04:28.51,0:04:30.64,Default,,0,0,0,,{\i1}Reagan, I want you{\i0}\N{\i1}designing Rafe's gadgets{\i0}
+Dialogue: 0,0:04:30.72,0:04:32.76,Default,,0,0,0,,{\i1}and running point{\i0}\N{\i1}from the surveillance boat.{\i0}
+Dialogue: 0,0:04:32.85,0:04:34.02,Default,,0,0,0,,{\i1}-[groans]{\i0}\N{\i1}-[Rafe] Mmm.{\i0}
+Dialogue: 0,0:04:34.10,0:04:36.48,Default,,0,0,0,,{\i1}Hey, let me know if you need{\i0}\N{\i1}a bitchin' Spotify playlist.{\i0}
+Dialogue: 0,0:04:36.56,0:04:39.48,Default,,0,0,0,,{\i1}Oh my God, a Spot-i-spy playlist.{\i0}
+Dialogue: 0,0:04:39.56,0:04:40.48,Default,,0,0,0,,{\i1}Oh, oh!{\i0}
+Dialogue: 0,0:04:40.56,0:04:42.85,Default,,0,0,0,,{\i1}I'll make the puns around here, thank you.{\i0}
+Dialogue: 0,0:04:42.93,0:04:44.18,Default,,0,0,0,,{\i1}[laughs] Please like me.{\i0}
+Dialogue: 0,0:04:44.26,0:04:47.01,Default,,0,0,0,,{\i1}[sarcastically] Rafe,{\i0}\N{\i1}so glad to be working with you.{\i0}
+Dialogue: 0,0:04:47.10,0:04:51.02,Default,,0,0,0,,{\i1}Yes, I can't wait to bond, Team Bond.{\i0}
+Dialogue: 0,0:04:51.10,0:04:52.89,Default,,0,0,0,,{\i1}-[laughs]{\i0}\N{\i1}-[groans]{\i0}
+Dialogue: 0,0:04:52.97,0:04:55.47,Default,,0,0,0,,{\i1}-[J.R. laughs]{\i0}\N{\i1}-[laughs] Hey, laughing is great.{\i0}
+Dialogue: 0,0:04:55.56,0:04:58.10,Default,,0,0,0,,{\i1}Shit. Shit. Shit. I cannot believe this.{\i0}
+Dialogue: 0,0:04:58.18,0:05:00.01,Default,,0,0,0,,{\i1}I can't work with someone{\i0}\N{\i1}I've hooked up with.{\i0}
+Dialogue: 0,0:05:00.10,0:05:01.98,Default,,0,0,0,,{\i1}Can't you just tell him{\i0}\N{\i1}you're not interested?{\i0}
+Dialogue: 0,0:05:02.06,0:05:03.69,Default,,0,0,0,,{\i1}You're usually Miss Brutal Honesty.{\i0}
+Dialogue: 0,0:05:03.76,0:05:05.93,Default,,0,0,0,,{\i1}Remember when you made Glenn cry{\i0}\N{\i1}at his own birthday?{\i0}
+Dialogue: 0,0:05:06.01,0:05:08.84,Default,,0,0,0,,{\i1}I was dancing too confidently,{\i0}\N{\i1}and I needed to hear it.{\i0}
+Dialogue: 0,0:05:08.93,0:05:10.68,Default,,0,0,0,,{\i1}It's different with relationships.{\i0}
+Dialogue: 0,0:05:10.76,0:05:12.09,Default,,0,0,0,,{\i1}Everybody I've ever broken up with{\i0}
+Dialogue: 0,0:05:12.18,0:05:15.43,Default,,0,0,0,,{\i1}makes me feel like the bad guy{\i0}\N{\i1}just for being direct.{\i0}
+Dialogue: 0,0:05:15.51,0:05:18.59,Default,,0,0,0,,{\i1}Took the liberty of grabbing{\i0}\N{\i1}an extra pudding cup for my pudding.{\i0}
+Dialogue: 0,0:05:18.68,0:05:21.68,Default,,0,0,0,,{\i1}You're boring!{\i0}\N{\i1}You're fucking boring, Steve.{\i0}
+Dialogue: 0,0:05:21.76,0:05:23.89,Default,,0,0,0,,{\i1}And the only thing{\i0}\N{\i1}keeping us together is inertia,{\i0}
+Dialogue: 0,0:05:23.97,0:05:28.80,Default,,0,0,0,,{\i1}and I feel more attachment{\i0}\N{\i1}to this disposable fork than I do to you!{\i0}
+Dialogue: 0,0:05:28.89,0:05:31.81,Default,,0,0,0,,{\i1}-[Steve sniffles]{\i0}\N{\i1}-[gasps] You monster.{\i0}
+Dialogue: 0,0:05:31.89,0:05:33.68,Default,,0,0,0,,{\i1}[crowd] Boo.{\i0}
+Dialogue: 0,0:05:34.85,0:05:38.27,Default,,0,0,0,,{\i1}From now on, my new strategy{\i0}\N{\i1}is to avoid hurt feelings,{\i0}
+Dialogue: 0,0:05:38.35,0:05:41.60,Default,,0,0,0,,{\i1}send zero signals,{\i0}\N{\i1}and just hope the guy gets the message.{\i0}
+Dialogue: 0,0:05:41.68,0:05:43.68,Default,,0,0,0,,{\i1}-[mysterious music plays]{\i0}\N{\i1}-[door lock beeping]{\i0}
+Dialogue: 0,0:05:43.76,0:05:44.76,Default,,0,0,0,,{\i1}-Rafe?{\i0}\N{\i1}-[sexy music plays]{\i0}
+Dialogue: 0,0:05:44.85,0:05:47.52,Default,,0,0,0,,{\i1}I guess I couldn't {\i0}<span style="style2">bear{\i0}{\i1} to leave.{\i0}
+Dialogue: 0,0:05:47.60,0:05:49.10,Default,,0,0,0,,{\i1}What the hell? Did you…{\i0}
+Dialogue: 0,0:05:49.18,0:05:51.06,Default,,0,0,0,,{\i1}-Did you bring that from home?{\i0}\N{\i1}-What do you mean?{\i0}
+Dialogue: 0,0:05:51.14,0:05:54.22,Default,,0,0,0,,{\i1}You literally dragged{\i0}\N{\i1}an entire bearskin rug in here.{\i0}
+Dialogue: 0,0:05:54.31,0:05:56.69,Default,,0,0,0,,{\i1}-Yes.{\i0}\N{\i1}-Just so you could make that pun?{\i0}
+Dialogue: 0,0:05:56.76,0:05:58.01,Default,,0,0,0,,{\i1}-Yes.{\i0}\N{\i1}-You got that rug--{\i0}
+Dialogue: 0,0:05:58.10,0:05:59.27,Default,,0,0,0,,{\i1}-Right.{\i0}\N{\i1}-Put it in your car--{\i0}
+Dialogue: 0,0:05:59.35,0:06:00.39,Default,,0,0,0,,{\i1}Drove over here, correct.{\i0}
+Dialogue: 0,0:06:00.47,0:06:02.47,Default,,0,0,0,,{\i1}So you could say,{\i0}\N{\i1}"I couldn't bear to leave."{\i0}
+Dialogue: 0,0:06:02.56,0:06:03.52,Default,,0,0,0,,{\i1}Bear to leave, right.{\i0}
+Dialogue: 0,0:06:03.60,0:06:06.60,Default,,0,0,0,,{\i1}I'm confused. I… is sex happening?{\i0}
+Dialogue: 0,0:06:06.68,0:06:07.51,Default,,0,0,0,,{\i1}[beeps]{\i0}
+Dialogue: 0,0:06:09.64,0:06:10.60,Default,,0,0,0,,{\i1}[groans]{\i0}
+Dialogue: 0,0:06:13.01,0:06:14.22,Default,,0,0,0,,{\i1}[Reagan on radio] {\i0}<span style="style2">{\an8}To the left.{\i0}
+Dialogue: 0,0:06:14.72,0:06:16.60,Default,,0,0,0,,{\i1}Now a little… a little to the right.{\i0}
+Dialogue: 0,0:06:17.14,0:06:19.85,Default,,0,0,0,,{\i1}Okay. Now make your entrance{\i0}\N{\i1}as quietly as possible.{\i0}
+Dialogue: 0,0:06:21.31,0:06:22.69,Default,,0,0,0,,{\i1}[alarm blaring]{\i0}
+Dialogue: 0,0:06:22.76,0:06:25.01,Default,,0,0,0,,{\i1}Nice of me to drop in.{\i0}
+Dialogue: 0,0:06:25.10,0:06:26.31,Default,,0,0,0,,{\i1}-Rafe, what the fuck?{\i0}\N{\i1}-[gasps]{\i0}
+Dialogue: 0,0:06:26.39,0:06:28.60,Default,,0,0,0,,{\i1}You're supposed to be a {\i0}<span style="style2">secret {\i0}{\i1}agent.{\i0}
+Dialogue: 0,0:06:28.68,0:06:30.56,Default,,0,0,0,,{\i1}And why are you wearing a tuxedo?{\i0}
+Dialogue: 0,0:06:30.64,0:06:32.89,Default,,0,0,0,,{\i1}This is a covert mission.{\i0}\N{\i1}It's not the Emmys.{\i0}
+Dialogue: 0,0:06:32.97,0:06:36.80,Default,,0,0,0,,{\i1}Sorry, love. Loudly is{\i0}\N{\i1}the only way I know how to enter.{\i0}
+Dialogue: 0,0:06:36.89,0:06:38.35,Default,,0,0,0,,{\i1}-Come on, man.{\i0}\N{\i1}-Awesome.{\i0}
+Dialogue: 0,0:06:38.43,0:06:41.10,Default,,0,0,0,,{\i1}Can we just keep things{\i0}\N{\i1}professional, please?{\i0}
+Dialogue: 0,0:06:41.18,0:06:42.60,Default,,0,0,0,,{\i1}Twelve bogeys approaching.{\i0}
+Dialogue: 0,0:06:42.68,0:06:44.14,Default,,0,0,0,,{\i1}[action music playing]{\i0}
+Dialogue: 0,0:06:44.22,0:06:46.39,Default,,0,0,0,,{\i1}-Initiate shoe-merang.{\i0}\N<span style="style2">-{\i0}{\i1}[Myc] Shoe-merang?{\i0}
+Dialogue: 0,0:06:46.47,0:06:49.39,Default,,0,0,0,,{\i1}It was kind of a name came first,{\i0}\N{\i1}idea came second kind of thing.{\i0}
+Dialogue: 0,0:06:49.47,0:06:52.80,Default,,0,0,0,,{\i1}Sorry, gentlemen,{\i0}\N{\i1}just need to tie these laces.{\i0}
+Dialogue: 0,0:06:53.31,0:06:55.56,Default,,0,0,0,,{\i1}[henchmen grunting and groaning]{\i0}
+Dialogue: 0,0:06:56.60,0:06:59.77,Default,,0,0,0,,{\i1}May God rest your {\i0}<span style="style2">soles.{\i0}
+Dialogue: 0,0:06:59.85,0:07:00.81,Default,,0,0,0,,{\i1}-Yes!{\i0}\N{\i1}-[groans]{\i0}
+Dialogue: 0,0:07:01.39,0:07:04.22,Default,,0,0,0,,{\i1}This man is the Michael Jordan{\i0}\N{\i1}of casual murder.{\i0}
+Dialogue: 0,0:07:04.31,0:07:06.39,Default,,0,0,0,,{\i1}Okay, Rafe,{\i0}\N{\i1}now you just need to find the machine.{\i0}
+Dialogue: 0,0:07:06.47,0:07:12.43,Default,,0,0,0,,{\i1}Well, if it isn't the constant thorn{\i0}\N{\i1}in my side, Rafe Masters.{\i0}
+Dialogue: 0,0:07:12.51,0:07:14.18,Default,,0,0,0,,{\i1}[Rafe] Dr. SkullFinger.{\i0}
+Dialogue: 0,0:07:14.26,0:07:17.68,Default,,0,0,0,,{\i1}Seems I've managed{\i0}\N{\i1}to penetrate your defenses.{\i0}
+Dialogue: 0,0:07:17.76,0:07:21.59,Default,,0,0,0,,{\i1}I assure you, that's the last thing{\i0}\N{\i1}you'll be penetrating.{\i0}
+Dialogue: 0,0:07:21.68,0:07:25.18,Default,,0,0,0,,{\i1}Are you sensing kind of a… vibe{\i0}\N{\i1}between these two?{\i0}
+Dialogue: 0,0:07:25.26,0:07:28.18,Default,,0,0,0,,{\i1}Ugh. I don't know.{\i0}\N{\i1}Everything this guy says is horny.{\i0}
+Dialogue: 0,0:07:28.26,0:07:30.72,Default,,0,0,0,,{\i1}Behold Project Gaslight.{\i0}
+Dialogue: 0,0:07:30.81,0:07:32.56,Default,,0,0,0,,{\i1}-[dramatic music plays]{\i0}\N{\i1}-[gasps]{\i0}
+Dialogue: 0,0:07:35.68,0:07:36.93,Default,,0,0,0,,{\i1}[both] Looks like a dick.{\i0}
+Dialogue: 0,0:07:37.01,0:07:38.22,Default,,0,0,0,,{\i1}-[laughs]{\i0}\N{\i1}-[Myc] Beat you to it.{\i0}
+Dialogue: 0,0:07:38.31,0:07:42.19,Default,,0,0,0,,{\i1}Ever since I fell in that vat of skulls{\i0}\N{\i1}and became wickedly twisted,{\i0}
+Dialogue: 0,0:07:42.26,0:07:43.76,Default,,0,0,0,,{\i1}I dreamed of this day.{\i0}
+Dialogue: 0,0:07:43.85,0:07:46.23,Default,,0,0,0,,{\i1}Rafe, it's time. Release the nanobots.{\i0}
+Dialogue: 0,0:07:46.31,0:07:49.85,Default,,0,0,0,,{\i1}SkullFinger, prepare to receive my load.{\i0}
+Dialogue: 0,0:07:49.93,0:07:51.18,Default,,0,0,0,,{\i1}Okay, yeah, I do hear it.{\i0}
+Dialogue: 0,0:07:53.18,0:07:56.93,Default,,0,0,0,,{\i1}What? No, my beautiful machine!{\i0}
+Dialogue: 0,0:07:57.51,0:08:01.05,Default,,0,0,0,,{\i1}Where on earth did you acquire{\i0}\N{\i1}such advanced technology?{\i0}
+Dialogue: 0,0:08:01.14,0:08:03.14,Default,,0,0,0,,{\i1}From my new girlfriend.{\i0}
+Dialogue: 0,0:08:03.22,0:08:05.85,Default,,0,0,0,,{\i1}-Whoa, we did not discuss that.{\i0}\N{\i1}-[coworkers laughing]{\i0}
+Dialogue: 0,0:08:05.93,0:08:07.93,Default,,0,0,0,,{\i1}Damn you, Masters.{\i0}
+Dialogue: 0,0:08:08.01,0:08:11.22,Default,,0,0,0,,{\i1}I couldn't have done this{\i0}\N{\i1}without your wonderful gadgets, Reagan,{\i0}
+Dialogue: 0,0:08:11.31,0:08:13.56,Default,,0,0,0,,{\i1}and now that{\i0}\N{\i1}we've gotten rid of the skull,{\i0}
+Dialogue: 0,0:08:13.64,0:08:15.43,Default,,0,0,0,,{\i1}it's time to finger.{\i0}
+Dialogue: 0,0:08:15.51,0:08:16.51,Default,,0,0,0,,{\i1}[coworkers laughing]{\i0}
+Dialogue: 0,0:08:16.60,0:08:18.77,Default,,0,0,0,,{\i1}Okay, fuck it,{\i0}\N{\i1}I gotta break things off with this guy.{\i0}
+Dialogue: 0,0:08:19.43,0:08:22.89,Default,,0,0,0,,{\i1}Rafe, okay, we need to talk.{\i0}\N{\i1}The boat was fun.{\i0}
+Dialogue: 0,0:08:22.97,0:08:25.10,Default,,0,0,0,,{\i1}Especially the sex part.{\i0}
+Dialogue: 0,0:08:25.60,0:08:27.77,Default,,0,0,0,,{\i1}Uh-huh. The thing is, that night,{\i0}
+Dialogue: 0,0:08:27.85,0:08:30.60,Default,,0,0,0,,{\i1}I was just trying to get{\i0}\N{\i1}something out of my system.{\i0}
+Dialogue: 0,0:08:30.68,0:08:33.47,Default,,0,0,0,,{\i1}What I'm trying to say{\i0}\N{\i1}is this has run its course.{\i0}
+Dialogue: 0,0:08:33.56,0:08:36.39,Default,,0,0,0,,{\i1}Wait a second,{\i0}\N{\i1}are you breaking up with me?{\i0}
+Dialogue: 0,0:08:36.47,0:08:38.76,Default,,0,0,0,,{\i1}[cries] How could you treat me like this{\i0}
+Dialogue: 0,0:08:38.85,0:08:41.64,Default,,0,0,0,,{\i1}after leading me on{\i0}\N{\i1}with all those gadgets?{\i0}
+Dialogue: 0,0:08:41.72,0:08:42.55,Default,,0,0,0,,{\i1}[sobbing]{\i0}
+Dialogue: 0,0:08:42.64,0:08:44.43,Default,,0,0,0,,{\i1}Is she abusing that man?{\i0}
+Dialogue: 0,0:08:44.51,0:08:46.14,Default,,0,0,0,,{\i1}What a heartless woman.{\i0}
+Dialogue: 0,0:08:46.22,0:08:48.05,Default,,0,0,0,,{\i1}-Misandry strikes again.{\i0}\N{\i1}-Why?{\i0}
+Dialogue: 0,0:08:48.14,0:08:49.52,Default,,0,0,0,,{\i1}-Why?! [cries]{\i0}\N{\i1}-What?{\i0}
+Dialogue: 0,0:08:49.60,0:08:51.77,Default,,0,0,0,,{\i1}No. [chuckles]{\i0}\N{\i1}I'm not breaking up with you.{\i0}
+Dialogue: 0,0:08:51.85,0:08:53.60,Default,,0,0,0,,{\i1}Phew. Okay.{\i0}
+Dialogue: 0,0:08:53.68,0:08:56.93,Default,,0,0,0,,{\i1}Because I have some very exciting news.{\i0}
+Dialogue: 0,0:08:57.01,0:08:59.68,Default,,0,0,0,,{\i1}I've actually been checking out{\i0}\N{\i1}houses in DC{\i0}
+Dialogue: 0,0:08:59.76,0:09:01.89,Default,,0,0,0,,{\i1}so I could move here indefinitely.{\i0}
+Dialogue: 0,0:09:01.97,0:09:02.80,Default,,0,0,0,,{\i1}What?!{\i0}
+Dialogue: 0,0:09:03.76,0:09:05.64,Default,,0,0,0,,{\i1}[robotic voice] This is totally fine.{\i0}
+Dialogue: 0,0:09:06.76,0:09:08.09,Default,,0,0,0,,{\i1}[Myc] {\i0}<span style="style2">So let me get this straight.{\i0}
+Dialogue: 0,0:09:08.18,0:09:10.43,Default,,0,0,0,,{\i1}You finally get laid{\i0}\N{\i1}by the first guy this year{\i0}
+Dialogue: 0,0:09:10.51,0:09:12.43,Default,,0,0,0,,{\i1}who doesn't run on a charger,{\i0}
+Dialogue: 0,0:09:12.51,0:09:14.47,Default,,0,0,0,,{\i1}and you want to ditch him?{\i0}
+Dialogue: 0,0:09:14.56,0:09:16.89,Default,,0,0,0,,{\i1}The guy is totally smothering me.{\i0}
+Dialogue: 0,0:09:16.97,0:09:20.89,Default,,0,0,0,,{\i1}I just want Dr. No Fucking Clue{\i0}\N{\i1}to Brexit my life{\i0}
+Dialogue: 0,0:09:20.97,0:09:23.01,Default,,0,0,0,,{\i1}without me having to feel guilty about it.{\i0}
+Dialogue: 0,0:09:23.10,0:09:25.35,Default,,0,0,0,,{\i1}I don't understand this at all.{\i0}\N{\i1}You're so lucky.{\i0}
+Dialogue: 0,0:09:25.43,0:09:28.68,Default,,0,0,0,,{\i1}I'd do anything to spend more time{\i0}\N{\i1}with Rafe. Has he mentioned me?{\i0}
+Dialogue: 0,0:09:28.76,0:09:31.01,Default,,0,0,0,,{\i1}Girl, if you wanna really get rid{\i0}\N{\i1}of this dude,{\i0}
+Dialogue: 0,0:09:31.10,0:09:33.02,Default,,0,0,0,,{\i1}there's only one solution left.{\i0}
+Dialogue: 0,0:09:33.10,0:09:35.48,Default,,0,0,0,,{\i1}-Ghost Protocol.{\i0}\N{\i1}-[eerie music plays]{\i0}
+Dialogue: 0,0:09:35.56,0:09:36.73,Default,,0,0,0,,{\i1}Ghost Protocol?{\i0}
+Dialogue: 0,0:09:36.81,0:09:40.06,Default,,0,0,0,,{\i1}You use Cognito's resources{\i0}\N{\i1}to fake your own death{\i0}
+Dialogue: 0,0:09:40.14,0:09:42.31,Default,,0,0,0,,{\i1}then go off the grid until he moves on.{\i0}
+Dialogue: 0,0:09:42.39,0:09:44.27,Default,,0,0,0,,{\i1}[discreetly] Trust me,{\i0}\N{\i1}this is how I've helped{\i0}
+Dialogue: 0,0:09:44.35,0:09:47.39,Default,,0,0,0,,{\i1}all the biggest dead celebrities{\i0}\N{\i1}escape the spotlight.{\i0}
+Dialogue: 0,0:09:47.47,0:09:49.51,Default,,0,0,0,,{\i1}The world thinks{\i0}\N{\i1}Tupac and Biggie are gone,{\i0}
+Dialogue: 0,0:09:49.60,0:09:51.35,Default,,0,0,0,,{\i1}but they're living their best lives{\i0}
+Dialogue: 0,0:09:51.43,0:09:53.26,Default,,0,0,0,,{\i1}in Upstate New York{\i0}\N{\i1}with three Pomeranians.{\i0}
+Dialogue: 0,0:09:53.35,0:09:56.89,Default,,0,0,0,,{\i1}-Aw.{\i0}\N{\i1}-We've all used the program for ourselves.{\i0}
+Dialogue: 0,0:09:56.97,0:09:58.35,Default,,0,0,0,,{\i1}I ghosted Ann Coulter.{\i0}
+Dialogue: 0,0:09:58.43,0:10:01.68,Default,,0,0,0,,{\i1}She made me role-play as a liberal{\i0}\N{\i1}just so she could drink my tears.{\i0}
+Dialogue: 0,0:10:01.76,0:10:03.05,Default,,0,0,0,,{\i1}Uh, I used it too.{\i0}
+Dialogue: 0,0:10:03.14,0:10:06.31,Default,,0,0,0,,{\i1}I had to ghost my old Burning Man crew{\i0}\N{\i1}at the Orgy Dome.{\i0}
+Dialogue: 0,0:10:06.39,0:10:08.22,Default,,0,0,0,,{\i1}What's the point of anonymous sex{\i0}
+Dialogue: 0,0:10:08.31,0:10:10.64,Default,,0,0,0,,{\i1}if you add each other{\i0}\N{\i1}on Facebook afterwards?!{\i0}
+Dialogue: 0,0:10:10.72,0:10:12.55,Default,,0,0,0,,{\i1}[Myc] I had to ghost Joe Rogan. [shudders]{\i0}
+Dialogue: 0,0:10:12.64,0:10:15.27,Default,,0,0,0,,{\i1}He loved tripping on mushrooms,{\i0}\N{\i1}but once he was high,{\i0}
+Dialogue: 0,0:10:15.35,0:10:18.23,Default,,0,0,0,,{\i1}he'd make me watch{\i0}\N{\i1}these Jordan Peterson videos with him.{\i0}
+Dialogue: 0,0:10:18.31,0:10:19.19,Default,,0,0,0,,{\i1}I had to end it.{\i0}
+Dialogue: 0,0:10:19.26,0:10:20.39,Default,,0,0,0,,{\i1}So, what do you think?{\i0}
+Dialogue: 0,0:10:20.47,0:10:21.35,Default,,0,0,0,,{\i1}Hmm.{\i0}
+Dialogue: 0,0:10:21.43,0:10:24.81,Default,,0,0,0,,{\i1}Fake my death{\i0}\N{\i1}to avoid getting texts from a man.{\i0}
+Dialogue: 0,0:10:24.89,0:10:25.72,Default,,0,0,0,,{\i1}[phone pings]{\i0}
+Dialogue: 0,0:10:29.47,0:10:30.85,Default,,0,0,0,,{\i1}[dramatic music plays]{\i0}
+Dialogue: 0,0:10:30.93,0:10:31.76,Default,,0,0,0,,{\i1}Fuck it.{\i0}
+Dialogue: 0,0:10:32.56,0:10:33.81,Default,,0,0,0,,{\i1}Ghost Protocol me.{\i0}
+Dialogue: 0,0:10:36.89,0:10:38.22,Default,,0,0,0,,{\i1}[J.R. laughs] Oh wow.{\i0}
+Dialogue: 0,0:10:38.31,0:10:39.14,Default,,0,0,0,,{\i1}What a kitchen.{\i0}
+Dialogue: 0,0:10:39.22,0:10:40.97,Default,,0,0,0,,{\i1}Is the stove gas or electric?{\i0}
+Dialogue: 0,0:10:41.06,0:10:42.73,Default,,0,0,0,,{\i1}Oh, it's magma-powered.{\i0}
+Dialogue: 0,0:10:42.81,0:10:43.77,Default,,0,0,0,,{\i1}Of course.{\i0}
+Dialogue: 0,0:10:43.85,0:10:48.14,Default,,0,0,0,,{\i1}Pots and pans, plots and plans. [laughs]{\i0}
+Dialogue: 0,0:10:48.22,0:10:50.64,Default,,0,0,0,,{\i1}Oh, and is that a doggy door for henchmen?{\i0}
+Dialogue: 0,0:10:50.72,0:10:53.76,Default,,0,0,0,,{\i1}You're telling me SkullFinger{\i0}\N{\i1}tore up the original hardwood?{\i0}
+Dialogue: 0,0:10:53.85,0:10:54.81,Default,,0,0,0,,{\i1}What a monster.{\i0}
+Dialogue: 0,0:10:54.89,0:10:57.47,Default,,0,0,0,,{\i1}The granite{\i0}\N{\i1}is so elegant though, isn't it?{\i0}
+Dialogue: 0,0:10:57.56,0:11:00.19,Default,,0,0,0,,{\i1}Makes it so much easier{\i0}\N{\i1}to clean up human remains.{\i0}
+Dialogue: 0,0:11:00.26,0:11:02.05,Default,,0,0,0,,{\i1}Well, I'm sold. Where do I sign?{\i0}
+Dialogue: 0,0:11:02.14,0:11:03.52,Default,,0,0,0,,{\i1}Just in blood, right here.{\i0}
+Dialogue: 0,0:11:03.60,0:11:05.52,Default,,0,0,0,,{\i1}I can drain the employee pension fund,{\i0}
+Dialogue: 0,0:11:05.60,0:11:06.98,Default,,0,0,0,,{\i1}buy this place for cheap,{\i0}
+Dialogue: 0,0:11:07.06,0:11:09.60,Default,,0,0,0,,{\i1}and start{\i0}\N{\i1}a tasty little Airbnb side hustle.{\i0}
+Dialogue: 0,0:11:09.68,0:11:10.51,Default,,0,0,0,,{\i1}[laughs]{\i0}
+Dialogue: 0,0:11:10.60,0:11:14.93,Default,,0,0,0,,{\i1}Jesus. I've been{\i0}\N{\i1}in the evil real estate game for 15 years,{\i0}
+Dialogue: 0,0:11:15.01,0:11:17.09,Default,,0,0,0,,{\i1}but that man's a psycho.{\i0}
+Dialogue: 0,0:11:17.85,0:11:20.48,Default,,0,0,0,,{\i1}[mellow acoustic guitar music playing]{\i0}
+Dialogue: 0,0:11:20.56,0:11:21.81,Default,,0,0,0,,{\i1}Rafe, over here.{\i0}
+Dialogue: 0,0:11:21.89,0:11:25.81,Default,,0,0,0,,{\i1}-[laughs] Reagan.{\i0}\N{\i1}-I can't wait to go on our second date.{\i0}
+Dialogue: 0,0:11:25.89,0:11:27.39,Default,,0,0,0,,{\i1}Oh no! What's that?{\i0}
+Dialogue: 0,0:11:27.47,0:11:30.55,Default,,0,0,0,,{\i1}-[tires screeching]{\i0}\N{\i1}-[dramatic music playing]{\i0}
+Dialogue: 0,0:11:30.64,0:11:32.10,Default,,0,0,0,,{\i1}Lock and load, Noel.{\i0}
+Dialogue: 0,0:11:32.97,0:11:36.35,Default,,0,0,0,,{\i1}["The Flower Duet" playing]{\i0}
+Dialogue: 0,0:11:41.22,0:11:43.18,Default,,0,0,0,,{\i1}[in slo-mo] Reagan!{\i0}
+Dialogue: 0,0:11:43.72,0:11:45.18,Default,,0,0,0,,{\i1}[gun firing]{\i0}
+Dialogue: 0,0:11:46.43,0:11:48.56,Default,,0,0,0,,{\i1}No!{\i0}
+Dialogue: 0,0:11:50.81,0:11:52.06,Default,,0,0,0,,{\i1}[tires screeching]{\i0}
+Dialogue: 0,0:11:53.60,0:11:54.43,Default,,0,0,0,,{\i1}[yells]{\i0}
+Dialogue: 0,0:11:54.51,0:11:57.68,Default,,0,0,0,,{\i1}-I've been shot so much! [grunts]{\i0}\N{\i1}-[sad music playing]{\i0}
+Dialogue: 0,0:11:57.76,0:12:01.43,Default,,0,0,0,,{\i1}[shouting] No!{\i0}
+Dialogue: 0,0:12:03.39,0:12:04.43,Default,,0,0,0,,{\i1}Reagan!{\i0}
+Dialogue: 0,0:12:04.51,0:12:07.51,Default,,0,0,0,,{\i1}I loved her,{\i0}\N{\i1}and she fell in garbage and exploded.{\i0}
+Dialogue: 0,0:12:07.60,0:12:09.06,Default,,0,0,0,,{\i1}[sobs]{\i0}
+Dialogue: 0,0:12:09.14,0:12:12.52,Default,,0,0,0,,{\i1}Oh my goodness.{\i0}\N{\i1}What a sudden, elaborate death.{\i0}
+Dialogue: 0,0:12:12.60,0:12:13.85,Default,,0,0,0,,{\i1}But what do I know?{\i0}
+Dialogue: 0,0:12:13.93,0:12:17.18,Default,,0,0,0,,{\i1}I'm just a very hot{\i0}\N{\i1}and very single onlooker.{\i0}
+Dialogue: 0,0:12:17.26,0:12:18.09,Default,,0,0,0,,{\i1}[sniffles]{\i0}
+Dialogue: 0,0:12:18.18,0:12:20.76,Default,,0,0,0,,{\i1}[whimsical music plays]{\i0}
+Dialogue: 0,0:12:20.85,0:12:21.68,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:12:22.18,0:12:23.85,Default,,0,0,0,,{\i1}Hell yeah, I'm dead!{\i0}
+Dialogue: 0,0:12:23.93,0:12:25.43,Default,,0,0,0,,{\i1}I've never felt more alive.{\i0}
+Dialogue: 0,0:12:25.51,0:12:26.97,Default,,0,0,0,,{\i1}Here, you've earned this.{\i0}
+Dialogue: 0,0:12:27.06,0:12:28.69,Default,,0,0,0,,{\i1}[trills, gulps]{\i0}
+Dialogue: 0,0:12:28.76,0:12:31.18,Default,,0,0,0,,{\i1}No!{\i0}
+Dialogue: 0,0:12:31.26,0:12:33.09,Default,,0,0,0,,{\i1}But maybe yes.{\i0}
+Dialogue: 0,0:12:33.18,0:12:37.31,Default,,0,0,0,,{\i1}[crying loudly]{\i0}
+Dialogue: 0,0:12:37.39,0:12:39.56,Default,,0,0,0,,{\i1}Okay, the crisis actors are all in place.{\i0}
+Dialogue: 0,0:12:39.64,0:12:42.52,Default,,0,0,0,,{\i1}These are pre-written eulogies.{\i0}\N{\i1}Please recite them verbatim.{\i0}
+Dialogue: 0,0:12:42.60,0:12:46.85,Default,,0,0,0,,{\i1}"Hi. I'm Andre. Gee, I hope{\i0}\N{\i1}I don't roll this eulogy up and smoke it."{\i0}
+Dialogue: 0,0:12:46.93,0:12:48.60,Default,,0,0,0,,{\i1}Is this what you really think of me?{\i0}
+Dialogue: 0,0:12:48.68,0:12:51.10,Default,,0,0,0,,{\i1}I'm not just a drug guy, you know?{\i0}\N{\i1}I speak Latin.{\i0}
+Dialogue: 0,0:12:51.18,0:12:52.22,Default,,0,0,0,,{\i1}-Yeah, sure.{\i0}\N{\i1}-Uh-huh.{\i0}
+Dialogue: 0,0:12:52.31,0:12:54.48,Default,,0,0,0,,{\i1}[Myc] Whatever, dude,{\i0}\N{\i1}you love weed. We get it.{\i0}
+Dialogue: 0,0:12:55.14,0:12:57.18,Default,,0,0,0,,{\i1}"Reagan Ridley had a brilliant mind,{\i0}
+Dialogue: 0,0:12:57.26,0:12:59.72,Default,,0,0,0,,{\i1}but she also knew how to rock a bold lip."{\i0}
+Dialogue: 0,0:12:59.81,0:13:01.06,Default,,0,0,0,,{\i1}[titters]{\i0}
+Dialogue: 0,0:13:01.14,0:13:02.06,Default,,0,0,0,,{\i1}You wish.{\i0}
+Dialogue: 0,0:13:02.14,0:13:04.35,Default,,0,0,0,,{\i1}"Reagan was an American hero."{\i0}
+Dialogue: 0,0:13:04.43,0:13:07.26,Default,,0,0,0,,{\i1}"We didn't agree politically, but…"{\i0}
+Dialogue: 0,0:13:08.10,0:13:09.73,Default,,0,0,0,,{\i1}Hmm, just ends there.{\i0}
+Dialogue: 0,0:13:09.81,0:13:11.48,Default,,0,0,0,,{\i1}[Myc] What can I say about Reagan{\i0}
+Dialogue: 0,0:13:11.97,0:13:14.97,Default,,0,0,0,,{\i1}that I haven't already written{\i0}\N{\i1}on a bathroom stall at work?{\i0}
+Dialogue: 0,0:13:15.93,0:13:19.26,Default,,0,0,0,,{\i1}[sobbing] Why? Why?!{\i0}
+Dialogue: 0,0:13:19.35,0:13:20.64,Default,,0,0,0,,{\i1}[exhales]{\i0}
+Dialogue: 0,0:13:20.72,0:13:24.47,Default,,0,0,0,,{\i1}Time to enjoy my death and catch up{\i0}\N{\i1}on some{\i0}<span style="style2"> Great British Bake Off.{\i0}
+Dialogue: 0,0:13:24.56,0:13:26.73,Default,,0,0,0,,{\i1}[sobbing]{\i0}
+Dialogue: 0,0:13:26.81,0:13:29.81,Default,,0,0,0,,{\i1}Hey, man, I know you're hurting.{\i0}\N{\i1}Is there anything that could cheer you up?{\i0}
+Dialogue: 0,0:13:29.89,0:13:32.06,Default,,0,0,0,,{\i1}Driving a tank{\i0}\N{\i1}through a bombed-out Soviet village?{\i0}
+Dialogue: 0,0:13:32.14,0:13:33.77,Default,,0,0,0,,{\i1}Choking someone out with a cumberbund?{\i0}
+Dialogue: 0,0:13:33.85,0:13:35.68,Default,,0,0,0,,{\i1}Oh, thank you. Brett, was it?{\i0}
+Dialogue: 0,0:13:35.76,0:13:38.39,Default,,0,0,0,,{\i1}But no, the only thing{\i0}\N{\i1}that could bring me peace{\i0}
+Dialogue: 0,0:13:38.47,0:13:41.01,Default,,0,0,0,,{\i1}is finding Reagan's killer.{\i0}
+Dialogue: 0,0:13:41.10,0:13:43.56,Default,,0,0,0,,{\i1}-[dramatic music plays]{\i0}\N{\i1}-Right, her killer.{\i0}
+Dialogue: 0,0:13:44.06,0:13:47.23,Default,,0,0,0,,{\i1}Well, um, I, uh, guess it could be anyone.{\i0}
+Dialogue: 0,0:13:49.31,0:13:50.89,Default,,0,0,0,,{\i1}-[Myc laughing]{\i0}\N{\i1}-[camera clicks]{\i0}
+Dialogue: 0,0:13:50.97,0:13:52.72,Default,,0,0,0,,{\i1}Do you wanna hear my confessions?{\i0}
+Dialogue: 0,0:13:52.81,0:13:55.52,Default,,0,0,0,,{\i1}-Oh come on.{\i0}\N{\i1}-Ashes to ashes, motherfucker.{\i0}
+Dialogue: 0,0:13:56.10,0:13:59.81,Default,,0,0,0,,{\i1}You know, now that you mention it, Brett,{\i0}\N{\i1}everyone here is acting a little strange.{\i0}
+Dialogue: 0,0:13:59.89,0:14:01.56,Default,,0,0,0,,{\i1}What? No, they're--{\i0}\N{\i1}I didn't mean to imply--{\i0}
+Dialogue: 0,0:14:01.64,0:14:05.47,Default,,0,0,0,,{\i1}Yes, it's like{\i0}\N{\i1}they don't even care Reagan's dead.{\i0}
+Dialogue: 0,0:14:05.56,0:14:06.94,Default,,0,0,0,,{\i1}Something's not right here.{\i0}
+Dialogue: 0,0:14:07.01,0:14:08.59,Default,,0,0,0,,{\i1}Probably best not to speculate.{\i0}
+Dialogue: 0,0:14:08.68,0:14:10.81,Default,,0,0,0,,{\i1}Brett, thanks specifically{\i0}\N{\i1}to your observations,{\i0}
+Dialogue: 0,0:14:10.89,0:14:13.35,Default,,0,0,0,,{\i1}I'm starting to think{\i0}\N{\i1}this may have been an inside job.{\i0}
+Dialogue: 0,0:14:13.43,0:14:14.26,Default,,0,0,0,,{\i1}Uh…{\i0}
+Dialogue: 0,0:14:14.35,0:14:15.48,Default,,0,0,0,,{\i1}[Myc] Ha, I get it.{\i0}
+Dialogue: 0,0:14:15.56,0:14:20.44,Default,,0,0,0,,{\i1}I'm gonna get to the bottom of it,{\i0}\N{\i1}but I'm gonna need a hand, an agent hand.{\i0}
+Dialogue: 0,0:14:20.51,0:14:22.01,Default,,0,0,0,,{\i1}-What do you say?{\i0}\N{\i1}-[gasps]{\i0}
+Dialogue: 0,0:14:22.10,0:14:23.89,Default,,0,0,0,,{\i1}You want {\i0}<span style="style2">me{\i0}{\i1} to help {\i0}<span style="style2">you?{\i0}
+Dialogue: 0,0:14:23.97,0:14:26.93,Default,,0,0,0,,{\i1}Oh my God, am I dreaming?{\i0}\N{\i1}This is the best day of my life!{\i0}
+Dialogue: 0,0:14:28.18,0:14:30.10,Default,,0,0,0,,{\i1}So sorry for our loss.{\i0}
+Dialogue: 0,0:14:30.18,0:14:32.39,Default,,0,0,0,,{\i1}[Andre] You just got ashed, sucker!{\i0}
+Dialogue: 0,0:14:33.72,0:14:38.14,Default,,0,0,0,,{\i1}And so that's the difference{\i0}\N{\i1}between a macaroon and a macaron.{\i0}
+Dialogue: 0,0:14:38.22,0:14:39.14,Default,,0,0,0,,{\i1}It's crazy, right?{\i0}
+Dialogue: 0,0:14:39.22,0:14:41.18,Default,,0,0,0,,{\i1}Fascinating. You need to ante.{\i0}
+Dialogue: 0,0:14:41.26,0:14:43.68,Default,,0,0,0,,{\i1}Guys, being dead?{\i0}\N{\i1}Best thing that's ever happened to me.{\i0}
+Dialogue: 0,0:14:43.76,0:14:46.05,Default,,0,0,0,,{\i1}I get to binge-watch TV.{\i0}\N{\i1}I don't have to answer any texts.{\i0}
+Dialogue: 0,0:14:46.14,0:14:47.27,Default,,0,0,0,,{\i1}I blew off jury duty.{\i0}
+Dialogue: 0,0:14:47.35,0:14:50.06,Default,,0,0,0,,{\i1}[chuckles] I'm almost gonna be sad{\i0}\N{\i1}when Rafe goes back to the UK.{\i0}
+Dialogue: 0,0:14:50.14,0:14:52.56,Default,,0,0,0,,{\i1}-[car horn plays "God Save the Queen"]{\i0}\N{\i1}-Did you hear that?{\i0}
+Dialogue: 0,0:14:52.64,0:14:54.43,Default,,0,0,0,,{\i1}-[car horn honking]{\i0}\N{\i1}-[tires screeching]{\i0}
+Dialogue: 0,0:14:54.51,0:14:55.34,Default,,0,0,0,,{\i1}[car crashes]{\i0}
+Dialogue: 0,0:14:56.43,0:14:59.10,Default,,0,0,0,,{\i1}Where is the confounded valet?{\i0}
+Dialogue: 0,0:14:59.18,0:15:02.14,Default,,0,0,0,,{\i1}Oh my Go-- What is he doing here?{\i0}\N{\i1}Who told him about poker night?{\i0}
+Dialogue: 0,0:15:02.22,0:15:03.14,Default,,0,0,0,,{\i1}-Uh-huh.{\i0}\N{\i1}-[button beeps]{\i0}
+Dialogue: 0,0:15:03.22,0:15:05.30,Default,,0,0,0,,{\i1}[Brett yelling, grunts]{\i0}
+Dialogue: 0,0:15:05.39,0:15:07.02,Default,,0,0,0,,{\i1}-[car alarm wailing]{\i0}\N{\i1}-Damn it, Brett.{\i0}
+Dialogue: 0,0:15:07.10,0:15:09.56,Default,,0,0,0,,{\i1}Oh, wow, awesome. Ejector seat.{\i0}
+Dialogue: 0,0:15:09.64,0:15:11.64,Default,,0,0,0,,{\i1}Do any of these buttons dispense Advil?{\i0}
+Dialogue: 0,0:15:11.72,0:15:13.26,Default,,0,0,0,,{\i1}They're coming! You gotta hide me.{\i0}
+Dialogue: 0,0:15:13.35,0:15:16.02,Default,,0,0,0,,{\i1}I just disappear you.{\i0}\N{\i1}It's on you to stay disappeared.{\i0}
+Dialogue: 0,0:15:16.10,0:15:19.31,Default,,0,0,0,,{\i1}Goddamn it,{\i0}\N{\i1}can't even enjoy my death in peace.{\i0}
+Dialogue: 0,0:15:19.39,0:15:20.60,Default,,0,0,0,,{\i1}Hey, dudes.{\i0}
+Dialogue: 0,0:15:20.68,0:15:24.60,Default,,0,0,0,,{\i1}My new, uh, partner here{\i0}\N{\i1}insisted on coming to poker night,{\i0}
+Dialogue: 0,0:15:24.68,0:15:27.60,Default,,0,0,0,,{\i1}and I couldn't think of{\i0}\N{\i1}any believable reasons why he shouldn't.{\i0}
+Dialogue: 0,0:15:27.68,0:15:30.35,Default,,0,0,0,,{\i1}Mind if I enter your little game?{\i0}
+Dialogue: 0,0:15:30.43,0:15:36.10,Default,,0,0,0,,{\i1}I brought $100,000{\i0}\N{\i1}in nonsequential, unmarked bills.{\i0}
+Dialogue: 0,0:15:36.18,0:15:38.31,Default,,0,0,0,,{\i1}[Myc] Uh, it's a five-dollar buy-in.{\i0}
+Dialogue: 0,0:15:38.39,0:15:40.68,Default,,0,0,0,,{\i1}Welp, I am gonna grab a brewski{\i0}
+Dialogue: 0,0:15:40.76,0:15:43.14,Default,,0,0,0,,{\i1}and, uh, a seltzer for him.{\i0}
+Dialogue: 0,0:15:43.22,0:15:44.22,Default,,0,0,0,,{\i1}Shaken, not stirred.{\i0}
+Dialogue: 0,0:15:44.31,0:15:46.73,Default,,0,0,0,,{\i1}-You want me to shake the seltzer?{\i0}\N{\i1}-I drink everything shaken!{\i0}
+Dialogue: 0,0:15:46.81,0:15:49.48,Default,,0,0,0,,{\i1}Now, let's play.{\i0}
+Dialogue: 0,0:15:51.43,0:15:53.22,Default,,0,0,0,,{\i1}What is he still doing in town?{\i0}
+Dialogue: 0,0:15:53.31,0:15:55.02,Default,,0,0,0,,{\i1}He says he wants to find your killer,{\i0}
+Dialogue: 0,0:15:55.10,0:15:58.39,Default,,0,0,0,,{\i1}and, uh, he maybe kind of sort of thinks{\i0}\N{\i1}someone on the team is involved.{\i0}
+Dialogue: 0,0:15:58.47,0:16:00.68,Default,,0,0,0,,{\i1}-And why would he think that?{\i0}\N{\i1}-I don't know.{\i0}
+Dialogue: 0,0:16:00.76,0:16:02.84,Default,,0,0,0,,{\i1}They were acting{\i0}\N{\i1}pretty suspicious at the funeral.{\i0}
+Dialogue: 0,0:16:02.93,0:16:05.89,Default,,0,0,0,,{\i1}On the bright side,{\i0}\N{\i1}I'm learning so much spy stuff.{\i0}
+Dialogue: 0,0:16:05.97,0:16:08.68,Default,,0,0,0,,{\i1}Rafe taught me{\i0}\N{\i1}how to blow up a vault with a motorcycle.{\i0}
+Dialogue: 0,0:16:08.76,0:16:11.01,Default,,0,0,0,,{\i1}It involves more vodka than you'd think.{\i0}
+Dialogue: 0,0:16:11.10,0:16:12.89,Default,,0,0,0,,{\i1}-[scary music plays]{\i0}\N{\i1}-Hey, what are you doing?{\i0}
+Dialogue: 0,0:16:17.47,0:16:19.55,Default,,0,0,0,,{\i1}All right, I'm all in.{\i0}
+Dialogue: 0,0:16:19.64,0:16:20.89,Default,,0,0,0,,{\i1}-Dude.{\i0}\N{\i1}-What the fuck?{\i0}
+Dialogue: 0,0:16:20.97,0:16:22.51,Default,,0,0,0,,{\i1}[Myc] We said five bucks, man.{\i0}
+Dialogue: 0,0:16:22.60,0:16:23.60,Default,,0,0,0,,{\i1}I call.{\i0}
+Dialogue: 0,0:16:23.68,0:16:24.72,Default,,0,0,0,,{\i1}[groups gasps]{\i0}
+Dialogue: 0,0:16:24.81,0:16:26.19,Default,,0,0,0,,{\i1}[Rafe] Interesting.{\i0}
+Dialogue: 0,0:16:26.26,0:16:29.59,Default,,0,0,0,,{\i1}Unlike everyone else here,{\i0}\N{\i1}you have no tells,{\i0}
+Dialogue: 0,0:16:29.68,0:16:31.01,Default,,0,0,0,,{\i1}and in my line of work,{\i0}
+Dialogue: 0,0:16:31.10,0:16:33.81,Default,,0,0,0,,{\i1}those tend to be the people{\i0}\N{\i1}with the most to hide.{\i0}
+Dialogue: 0,0:16:33.89,0:16:36.77,Default,,0,0,0,,{\i1}Tell me where Reagan's killer is!{\i0}\N{\i1}What do you know?{\i0}
+Dialogue: 0,0:16:36.85,0:16:39.60,Default,,0,0,0,,{\i1}Damn, why am I always attracted to crazy?{\i0}
+Dialogue: 0,0:16:39.68,0:16:44.01,Default,,0,0,0,,{\i1}[deep voice] Not one more word,{\i0}\N{\i1}or your little sidekick here gets it{\i0}
+Dialogue: 0,0:16:44.10,0:16:47.77,Default,,0,0,0,,{\i1}at the hands of the nefarious, uh,{\i0}
+Dialogue: 0,0:16:47.85,0:16:50.06,Default,,0,0,0,,{\i1}Strainer Face.{\i0}
+Dialogue: 0,0:16:50.14,0:16:51.56,Default,,0,0,0,,{\i1}Strainer Face?{\i0}
+Dialogue: 0,0:16:51.64,0:16:52.77,Default,,0,0,0,,{\i1}Yes, that checks out.{\i0}
+Dialogue: 0,0:16:52.85,0:16:56.10,Default,,0,0,0,,{\i1}Just as I suspected,{\i0}\N{\i1}you {\i0}<span style="style2">were{\i0}{\i1} harboring Reagan's killer.{\i0}
+Dialogue: 0,0:16:56.18,0:16:59.35,Default,,0,0,0,,{\i1}You should just give up{\i0}\N{\i1}and move on with your life.{\i0}
+Dialogue: 0,0:16:59.43,0:17:01.43,Default,,0,0,0,,{\i1}Maybe take a pottery class or something.{\i0}
+Dialogue: 0,0:17:01.51,0:17:04.64,Default,,0,0,0,,{\i1}I'll never give up.{\i0}\N{\i1}Reagan wouldn't have wanted me to.{\i0}
+Dialogue: 0,0:17:04.72,0:17:05.64,Default,,0,0,0,,{\i1}[sighs]{\i0}
+Dialogue: 0,0:17:05.72,0:17:08.60,Default,,0,0,0,,{\i1}How are you so wrong all the time?{\i0}
+Dialogue: 0,0:17:08.68,0:17:09.93,Default,,0,0,0,,{\i1}-Oh.{\i0}\N{\i1}-Henchmen, roll out.{\i0}
+Dialogue: 0,0:17:12.10,0:17:15.64,Default,,0,0,0,,{\i1}[group coughing]{\i0}
+Dialogue: 0,0:17:15.72,0:17:18.35,Default,,0,0,0,,{\i1}Goddamn Strainer Face.{\i0}
+Dialogue: 0,0:17:18.43,0:17:19.56,Default,,0,0,0,,{\i1}[coughing]{\i0}
+Dialogue: 0,0:17:19.64,0:17:20.81,Default,,0,0,0,,{\i1}They left me?{\i0}
+Dialogue: 0,0:17:20.89,0:17:22.93,Default,,0,0,0,,{\i1}I… I mean… I mean, escaped us.{\i0}
+Dialogue: 0,0:17:23.01,0:17:25.72,Default,,0,0,0,,{\i1}We'll track them down. I have my methods.{\i0}
+Dialogue: 0,0:17:25.81,0:17:28.27,Default,,0,0,0,,{\i1}But in the meantime,{\i0}\N{\i1}if you're going to be a superspy,{\i0}
+Dialogue: 0,0:17:28.35,0:17:31.64,Default,,0,0,0,,{\i1}you need to be able to defend yourself{\i0}\N{\i1}in situations like this.{\i0}
+Dialogue: 0,0:17:31.72,0:17:33.68,Default,,0,0,0,,{\i1}-I want to give you something.{\i0}\N{\i1}-A gun?{\i0}
+Dialogue: 0,0:17:33.76,0:17:38.89,Default,,0,0,0,,{\i1}Even better. This is a special timepiece{\i0}\N{\i1}that emits a cloud of knockout gas.{\i0}
+Dialogue: 0,0:17:38.97,0:17:42.10,Default,,0,0,0,,{\i1}It was the last spy gadget{\i0}\N{\i1}Reagan ever made me.{\i0}
+Dialogue: 0,0:17:42.18,0:17:45.56,Default,,0,0,0,,{\i1}So you get a pistol,{\i0}\N{\i1}and I get a little watch that farts?{\i0}
+Dialogue: 0,0:17:45.64,0:17:48.27,Default,,0,0,0,,{\i1}-Yes, that's basically it.{\i0}\N{\i1}-Okay, okay, I'm into it.{\i0}
+Dialogue: 0,0:17:48.35,0:17:49.48,Default,,0,0,0,,{\i1}Yes, that's right.{\i0}
+Dialogue: 0,0:17:49.56,0:17:53.10,Default,,0,0,0,,{\i1}Divert the entire pension fund{\i0}\N{\i1}into my personal account.{\i0}
+Dialogue: 0,0:17:53.18,0:17:56.06,Default,,0,0,0,,{\i1}It's not embezzling.{\i0}\N{\i1}It's a surefire investment.{\i0}
+Dialogue: 0,0:17:56.14,0:17:57.39,Default,,0,0,0,,{\i1}I'm invezzling.{\i0}
+Dialogue: 0,0:17:58.22,0:17:59.80,Default,,0,0,0,,{\i1}I mean, this is America.{\i0}
+Dialogue: 0,0:17:59.89,0:18:01.14,Default,,0,0,0,,{\i1}This is barely illegal.{\i0}
+Dialogue: 0,0:18:01.22,0:18:02.72,Default,,0,0,0,,{\i1}-Fucking tight-ass.{\i0}\N{\i1}-[phone dialing]{\i0}
+Dialogue: 0,0:18:03.31,0:18:05.35,Default,,0,0,0,,{\i1}Alan, it's J.R.{\i0}
+Dialogue: 0,0:18:05.43,0:18:07.56,Default,,0,0,0,,{\i1}Have I got an opportunity for you.{\i0}
+Dialogue: 0,0:18:07.64,0:18:11.31,Default,,0,0,0,,{\i1}Are you still looking for an island{\i0}\N{\i1}where you can hunt interns for sport?{\i0}
+Dialogue: 0,0:18:11.39,0:18:13.97,Default,,0,0,0,,{\i1}Better snap it up before Oprah does.{\i0}
+Dialogue: 0,0:18:14.64,0:18:18.06,Default,,0,0,0,,{\i1}Gigi, thanks for letting us crash{\i0}\N{\i1}at Tupac and Biggie's old safe house.{\i0}
+Dialogue: 0,0:18:18.14,0:18:20.47,Default,,0,0,0,,{\i1}You can really tell{\i0}\N{\i1}they weren't getting along at this point.{\i0}
+Dialogue: 0,0:18:20.56,0:18:23.27,Default,,0,0,0,,{\i1}Reagan, this is {\i0}<span style="style2">not{\i0}{\i1} a long-term solution.{\i0}
+Dialogue: 0,0:18:23.35,0:18:25.64,Default,,0,0,0,,{\i1}Look at us.{\i0}\N{\i1}No one can agree what to watch on TV.{\i0}
+Dialogue: 0,0:18:25.72,0:18:27.85,Default,,0,0,0,,{\i1}Glenn has totally destroyed{\i0}\N{\i1}our snack supply.{\i0}
+Dialogue: 0,0:18:27.93,0:18:29.60,Default,,0,0,0,,{\i1}[chomping] What? I stress eat.{\i0}
+Dialogue: 0,0:18:29.68,0:18:30.81,Default,,0,0,0,,{\i1}[sneezes]{\i0}
+Dialogue: 0,0:18:30.89,0:18:33.22,Default,,0,0,0,,{\i1}[Myc] Yeah, Reagan.{\i0}\N{\i1}We're all hiding in a panic room{\i0}
+Dialogue: 0,0:18:33.31,0:18:34.94,Default,,0,0,0,,{\i1}from your psychopath boyfriend.{\i0}
+Dialogue: 0,0:18:35.01,0:18:38.30,Default,,0,0,0,,{\i1}It's time to call it. Pull the Band-Aid.{\i0}
+Dialogue: 0,0:18:38.39,0:18:40.97,Default,,0,0,0,,{\i1}Oh, really?{\i0}\N{\i1}Would you tell Joe Rogan the truth?{\i0}
+Dialogue: 0,0:18:41.06,0:18:43.56,Default,,0,0,0,,{\i1}[Myc] I mean, he would probably say{\i0}\N{\i1}the truth is a spectrum,{\i0}
+Dialogue: 0,0:18:43.64,0:18:45.39,Default,,0,0,0,,{\i1}and I would tell him that makes no sense,{\i0}
+Dialogue: 0,0:18:45.47,0:18:47.89,Default,,0,0,0,,{\i1}and then he'd put me into a headlock,{\i0}\N{\i1}get insanely high,{\i0}
+Dialogue: 0,0:18:47.97,0:18:51.43,Default,,0,0,0,,{\i1}and then jump into{\i0}\N{\i1}a sensory deprivation tank, so no.{\i0}
+Dialogue: 0,0:18:51.51,0:18:53.55,Default,,0,0,0,,{\i1}And, Andre,{\i0}\N{\i1}I assume you're gonna be telling{\i0}
+Dialogue: 0,0:18:53.64,0:18:56.18,Default,,0,0,0,,{\i1}that insane sex cult where to find you?{\i0}
+Dialogue: 0,0:18:56.26,0:18:57.68,Default,,0,0,0,,{\i1}Oh God, no.{\i0}
+Dialogue: 0,0:18:57.76,0:19:00.09,Default,,0,0,0,,{\i1}I really don't have{\i0}\N{\i1}the emotional bandwidth{\i0}
+Dialogue: 0,0:19:00.18,0:19:01.85,Default,,0,0,0,,{\i1}for multiple sex cults right now.{\i0}
+Dialogue: 0,0:19:01.93,0:19:03.64,Default,,0,0,0,,{\i1}See? You're all hypocrites.{\i0}
+Dialogue: 0,0:19:03.72,0:19:07.35,Default,,0,0,0,,{\i1}We've all ghosted people,{\i0}\N{\i1}and this is the craziest one of them all.{\i0}
+Dialogue: 0,0:19:07.43,0:19:10.31,Default,,0,0,0,,{\i1}I am telling you,{\i0}\N{\i1}we just need to wait him out.{\i0}
+Dialogue: 0,0:19:10.39,0:19:14.56,Default,,0,0,0,,{\i1}In breaking news, supervillain SkullFinger{\i0}\N{\i1}was captured at his island lair,{\i0}
+Dialogue: 0,0:19:14.64,0:19:15.60,Default,,0,0,0,,{\i1}which is on the market…{\i0}
+Dialogue: 0,0:19:15.68,0:19:18.51,Default,,0,0,0,,{\i1}Or find him a distraction.{\i0}
+Dialogue: 0,0:19:18.60,0:19:20.27,Default,,0,0,0,,{\i1}[suspenseful music playing]{\i0}
+Dialogue: 0,0:19:21.31,0:19:23.48,Default,,0,0,0,,{\i1}[power shuts down]{\i0}
+Dialogue: 0,0:19:25.31,0:19:27.35,Default,,0,0,0,,{\i1}It's you. How'd you get in here?{\i0}
+Dialogue: 0,0:19:27.43,0:19:29.06,Default,,0,0,0,,{\i1}You'd be shocked what a combination{\i0}
+Dialogue: 0,0:19:29.14,0:19:32.22,Default,,0,0,0,,{\i1}of science and feminine wiles{\i0}\N{\i1}can accomplish.{\i0}
+Dialogue: 0,0:19:32.31,0:19:35.69,Default,,0,0,0,,{\i1}[device voice] {\i0}<span style="style2">AI mission assist{\i0}\N<span style="style2">reports zero seductions.{\i0}
+Dialogue: 0,0:19:35.76,0:19:37.34,Default,,0,0,0,,{\i1}Okay, fine, it was all science.{\i0}
+Dialogue: 0,0:19:37.43,0:19:40.60,Default,,0,0,0,,{\i1}Look, I'm here to bust you out{\i0}\N{\i1}so you can be Rafe's nemesis again.{\i0}
+Dialogue: 0,0:19:40.68,0:19:42.76,Default,,0,0,0,,{\i1}I've heard the way{\i0}\N{\i1}you guys talk to each other.{\i0}
+Dialogue: 0,0:19:42.85,0:19:45.06,Default,,0,0,0,,{\i1}You are meant to be together.{\i0}
+Dialogue: 0,0:19:45.14,0:19:46.81,Default,,0,0,0,,{\i1}Oh, honey, no, thanks.{\i0}
+Dialogue: 0,0:19:46.89,0:19:49.31,Default,,0,0,0,,{\i1}I actually realized{\i0}\N{\i1}that whole hero-nemesis thing{\i0}
+Dialogue: 0,0:19:49.39,0:19:51.02,Default,,0,0,0,,{\i1}was, like, super toxic.{\i0}
+Dialogue: 0,0:19:51.10,0:19:52.98,Default,,0,0,0,,{\i1}I mean, the guy was obsessed with me.{\i0}
+Dialogue: 0,0:19:53.06,0:19:54.39,Default,,0,0,0,,{\i1}-Honestly, he's--{\i0}\N{\i1}-A bit much.{\i0}
+Dialogue: 0,0:19:54.47,0:19:55.97,Default,,0,0,0,,{\i1}A bit much, yes.{\i0}
+Dialogue: 0,0:19:56.06,0:20:00.52,Default,,0,0,0,,{\i1}Plus, life in here is way easier.{\i0}\N{\i1}I'm doing yoga, learning to cross-stitch.{\i0}
+Dialogue: 0,0:20:00.60,0:20:02.48,Default,,0,0,0,,{\i1}I'm even catching up{\i0}\N{\i1}on{\i0}<span style="style2"> Great British Bake Off.{\i0}
+Dialogue: 0,0:20:02.56,0:20:03.69,Default,,0,0,0,,{\i1}It's amazing, right?{\i0}
+Dialogue: 0,0:20:03.76,0:20:06.80,Default,,0,0,0,,{\i1}Macarons and macaroons. I had no idea.{\i0}
+Dialogue: 0,0:20:06.89,0:20:08.10,Default,,0,0,0,,{\i1}I know.{\i0}
+Dialogue: 0,0:20:08.18,0:20:09.64,Default,,0,0,0,,{\i1}[sighing] Well, I get it.{\i0}
+Dialogue: 0,0:20:09.72,0:20:12.51,Default,,0,0,0,,{\i1}At this point, I just wish the guy{\i0}\N{\i1}would forget about me completely.{\i0}
+Dialogue: 0,0:20:12.60,0:20:14.35,Default,,0,0,0,,{\i1}You know, if that's what you want,{\i0}
+Dialogue: 0,0:20:14.43,0:20:17.64,Default,,0,0,0,,{\i1}you could always just rebuild{\i0}\N{\i1}Project Gaslight.{\i0}
+Dialogue: 0,0:20:17.72,0:20:20.68,Default,,0,0,0,,{\i1}The blueprints for it{\i0}\N{\i1}are still at my volcanic island lair.{\i0}
+Dialogue: 0,0:20:20.76,0:20:22.84,Default,,0,0,0,,{\i1}While you're at it,{\i0}\N{\i1}would you mind feeding my evil cat?{\i0}
+Dialogue: 0,0:20:22.93,0:20:26.60,Default,,0,0,0,,{\i1}I've never wiped{\i0}\N{\i1}someone's mind completely blank.{\i0}
+Dialogue: 0,0:20:26.68,0:20:28.35,Default,,0,0,0,,{\i1}-It seems--{\i0}\N{\i1}-Evil?{\i0}
+Dialogue: 0,0:20:28.43,0:20:30.35,Default,,0,0,0,,{\i1}You are a mad scientist, are you not?{\i0}
+Dialogue: 0,0:20:30.43,0:20:32.39,Default,,0,0,0,,{\i1}I'm not mad. I'm just disappointed.{\i0}
+Dialogue: 0,0:20:32.47,0:20:34.26,Default,,0,0,0,,{\i1}But you do want to take over{\i0}\N{\i1}the world, right?{\i0}
+Dialogue: 0,0:20:34.35,0:20:35.43,Default,,0,0,0,,{\i1}Everyone wants that.{\i0}
+Dialogue: 0,0:20:35.51,0:20:39.39,Default,,0,0,0,,{\i1}Honey, denial isn't just a river{\i0}\N{\i1}I tried to steal with a laser.{\i0}
+Dialogue: 0,0:20:39.47,0:20:42.89,Default,,0,0,0,,{\i1}I'm a good person. I just need to finish{\i0}\N{\i1}this one thing. I'll need some--{\i0}
+Dialogue: 0,0:20:42.97,0:20:44.30,Default,,0,0,0,,{\i1}-Henchmen?{\i0}\N{\i1}-Friends.{\i0}
+Dialogue: 0,0:20:45.47,0:20:46.64,Default,,0,0,0,,{\i1}Let's keep it up, guys.{\i0}
+Dialogue: 0,0:20:46.72,0:20:49.05,Default,,0,0,0,,{\i1}After this,{\i0}\N{\i1}we can go back to our normal lives.{\i0}
+Dialogue: 0,0:20:49.14,0:20:53.27,Default,,0,0,0,,{\i1}[Myc] Reagan, do we really have to build{\i0}\N{\i1}this huge machine? Can't you just milk me?{\i0}
+Dialogue: 0,0:20:53.35,0:20:56.10,Default,,0,0,0,,{\i1}Jesus, Myc,{\i0}\N{\i1}that is your solution for everything.{\i0}
+Dialogue: 0,0:20:56.18,0:20:58.51,Default,,0,0,0,,{\i1}[mocking] We have to brainwash Congress.{\i0}\N{\i1}Milk me.{\i0}
+Dialogue: 0,0:20:58.60,0:21:00.60,Default,,0,0,0,,{\i1}There was a terrorist attack. Milk me.{\i0}
+Dialogue: 0,0:21:00.68,0:21:01.51,Default,,0,0,0,,{\i1}It's not enough.{\i0}
+Dialogue: 0,0:21:01.60,0:21:05.31,Default,,0,0,0,,{\i1}Rafe is hardwired with decades{\i0}\N{\i1}of codependency and toxic masculinity.{\i0}
+Dialogue: 0,0:21:05.39,0:21:07.77,Default,,0,0,0,,{\i1}-On top of that, he's obsessed with me.{\i0}\N{\i1}-Brag.{\i0}
+Dialogue: 0,0:21:07.85,0:21:10.48,Default,,0,0,0,,{\i1}Fixing this is gonna take{\i0}\N{\i1}something stronger.{\i0}
+Dialogue: 0,0:21:10.56,0:21:12.77,Default,,0,0,0,,{\i1}[Myc] Well,{\i0}\N{\i1}you don't have to insult my goo.{\i0}
+Dialogue: 0,0:21:12.85,0:21:14.18,Default,,0,0,0,,{\i1}[meowing]{\i0}
+Dialogue: 0,0:21:14.26,0:21:16.34,Default,,0,0,0,,{\i1}Well, hey there, little buddy. I--{\i0}
+Dialogue: 0,0:21:16.43,0:21:20.35,Default,,0,0,0,,{\i1}-[hisses]{\i0}\N{\i1}-Oh, ow! Goddamn evil cat! God! [groans]{\i0}
+Dialogue: 0,0:21:20.43,0:21:23.47,Default,,0,0,0,,{\i1}I'll be right back. I'm gonna raid{\i0}\N{\i1}SkullFinger's closet for a clean shirt.{\i0}
+Dialogue: 0,0:21:23.56,0:21:25.06,Default,,0,0,0,,{\i1}Could I pull off a black turtleneck?{\i0}
+Dialogue: 0,0:21:25.14,0:21:27.47,Default,,0,0,0,,{\i1}You guys would tell me{\i0}\N{\i1}if I couldn't pull that off, right?{\i0}
+Dialogue: 0,0:21:32.26,0:21:34.22,Default,,0,0,0,,{\an8}{\i1}[Brett laughs] Oh!{\i0}
+Dialogue: 0,0:21:34.31,0:21:37.06,Default,,0,0,0,,{\i1}[laughs] Nothing like the intimacy{\i0}\N{\i1}of a tandem jump.{\i0}
+Dialogue: 0,0:21:37.14,0:21:38.93,Default,,0,0,0,,{\i1}I feel so close to you.{\i0}
+Dialogue: 0,0:21:39.01,0:21:40.14,Default,,0,0,0,,{\i1}Ah! [grunts]{\i0}
+Dialogue: 0,0:21:40.72,0:21:43.26,Default,,0,0,0,,{\i1}-Oh. Excellent work, Agent Hand.{\i0}\N{\i1}-[exhales] Oh.{\i0}
+Dialogue: 0,0:21:43.35,0:21:44.56,Default,,0,0,0,,{\i1}Now, remember your training,{\i0}
+Dialogue: 0,0:21:44.64,0:21:47.72,Default,,0,0,0,,{\i1}and you'll be getting{\i0}\N{\i1}your double-0 status in no time.{\i0}
+Dialogue: 0,0:21:47.81,0:21:50.23,Default,,0,0,0,,{\i1}Wow, so you mentioned me to MI6?{\i0}
+Dialogue: 0,0:21:50.31,0:21:52.69,Default,,0,0,0,,{\i1}Oh, well, I mean, not yet,{\i0}\N{\i1}but I'm going to,{\i0}
+Dialogue: 0,0:21:52.76,0:21:55.34,Default,,0,0,0,,{\i1}just as soon as we're done{\i0}\N{\i1}with this mission.{\i0}
+Dialogue: 0,0:21:55.43,0:21:57.31,Default,,0,0,0,,{\i1}Once I find that killer,{\i0}
+Dialogue: 0,0:21:57.39,0:22:01.56,Default,,0,0,0,,{\i1}I'm going to shoot so many people,{\i0}\N{\i1}it will make the American news.{\i0}
+Dialogue: 0,0:22:01.64,0:22:03.14,Default,,0,0,0,,{\i1}[dramatic music plays]{\i0}
+Dialogue: 0,0:22:04.22,0:22:05.26,Default,,0,0,0,,{\i1}Oh man.{\i0}
+Dialogue: 0,0:22:08.01,0:22:09.22,Default,,0,0,0,,{\i1}[group gasps]{\i0}
+Dialogue: 0,0:22:09.31,0:22:11.73,Default,,0,0,0,,{\i1}Knock, knock. Who's there?{\i0}
+Dialogue: 0,0:22:11.81,0:22:12.85,Default,,0,0,0,,{\i1}Death.{\i0}
+Dialogue: 0,0:22:12.93,0:22:15.35,Default,,0,0,0,,{\i1}-And Brett.{\i0}\N{\i1}-[Myc gasps] How did you find us?{\i0}
+Dialogue: 0,0:22:15.43,0:22:18.68,Default,,0,0,0,,{\i1}I simply activated my tracker{\i0}\N{\i1}in Reagan's cell phone.{\i0}
+Dialogue: 0,0:22:18.76,0:22:20.97,Default,,0,0,0,,{\i1}You installed a tracker in Reagan's phone?{\i0}
+Dialogue: 0,0:22:21.06,0:22:24.14,Default,,0,0,0,,{\i1}Uh, yes, obviously.{\i0}\N{\i1}I do that in every relationship.{\i0}
+Dialogue: 0,0:22:24.22,0:22:25.89,Default,,0,0,0,,{\i1}-Don't you guys?{\i0}\N{\i1}-[Myc] No, I don't.{\i0}
+Dialogue: 0,0:22:25.97,0:22:27.85,Default,,0,0,0,,{\i1}-That's fucked up.{\i0}\N{\i1}-[Myc] That's being a stalker.{\i0}
+Dialogue: 0,0:22:27.93,0:22:29.35,Default,,0,0,0,,{\i1}Whatever, I'm a spy.{\i0}
+Dialogue: 0,0:22:29.43,0:22:30.76,Default,,0,0,0,,{\i1}-[cocks gun]{\i0}\N{\i1}-Now, where is the man{\i0}
+Dialogue: 0,0:22:30.85,0:22:33.10,Default,,0,0,0,,{\i1}who killed my girlfriend? Where is he?{\i0}
+Dialogue: 0,0:22:33.18,0:22:35.01,Default,,0,0,0,,{\i1}Not so fast, Rafe.{\i0}
+Dialogue: 0,0:22:35.10,0:22:36.93,Default,,0,0,0,,{\i1}Brett. But why?{\i0}
+Dialogue: 0,0:22:37.01,0:22:39.26,Default,,0,0,0,,{\i1}If being a secret agent{\i0}\N{\i1}means that I have to be like you,{\i0}
+Dialogue: 0,0:22:39.35,0:22:40.39,Default,,0,0,0,,{\i1}then I don't want to.{\i0}
+Dialogue: 0,0:22:40.47,0:22:43.22,Default,,0,0,0,,{\i1}You're not suave and cool.{\i0}\N{\i1}You're insecure.{\i0}
+Dialogue: 0,0:22:43.31,0:22:46.06,Default,,0,0,0,,{\i1}-And honestly, kind of a huge misogynist.{\i0}\N{\i1}-Uh, yeah.{\i0}
+Dialogue: 0,0:22:46.14,0:22:47.27,Default,,0,0,0,,{\i1}-A little bit.{\i0}\N{\i1}-[Myc] Totally.{\i0}
+Dialogue: 0,0:22:47.35,0:22:50.52,Default,,0,0,0,,{\i1}It's almost like guys with weapons{\i0}\N{\i1}are compensating for something.{\i0}
+Dialogue: 0,0:22:51.01,0:22:52.39,Default,,0,0,0,,{\i1}[shouts] Hell yeah!{\i0}
+Dialogue: 0,0:22:52.47,0:22:55.35,Default,,0,0,0,,{\i1}This bad boy's got some fucking firepower!{\i0}
+Dialogue: 0,0:22:55.43,0:22:56.81,Default,,0,0,0,,{\i1}Whoo! What? What'd I miss?{\i0}
+Dialogue: 0,0:22:56.89,0:22:59.60,Default,,0,0,0,,{\i1}So, unfortunately, Agent Masters,{\i0}
+Dialogue: 0,0:22:59.68,0:23:01.64,Default,,0,0,0,,{\i1}your time has run out.{\i0}
+Dialogue: 0,0:23:01.72,0:23:02.93,Default,,0,0,0,,{\i1}[gasps]{\i0}
+Dialogue: 0,0:23:03.85,0:23:05.85,Default,,0,0,0,,{\i1}-[device farts]{\i0}\N{\i1}-[Rafe gasps, coughs]{\i0}
+Dialogue: 0,0:23:05.93,0:23:07.39,Default,,0,0,0,,{\i1}-[Myc] Nice pun.{\i0}\N{\i1}-Well-done.{\i0}
+Dialogue: 0,0:23:07.47,0:23:08.93,Default,,0,0,0,,{\i1}-Tagline worthy.{\i0}\N{\i1}-[Gigi] Mm-hmm.{\i0}
+Dialogue: 0,0:23:10.68,0:23:13.68,Default,,0,0,0,,{\i1}What's happening? What's going on?{\i0}
+Dialogue: 0,0:23:14.43,0:23:16.60,Default,,0,0,0,,{\i1}-[dramatic music playing]{\i0}\N{\i1}-[grunting]{\i0}
+Dialogue: 0,0:23:16.68,0:23:20.10,Default,,0,0,0,,{\i1}What's wrong, Rafe?{\i0}\N{\i1}Don't like being tied down?{\i0}
+Dialogue: 0,0:23:20.18,0:23:22.68,Default,,0,0,0,,{\i1}[Myc] You know, this look{\i0}\N{\i1}is actually an improvement for you.{\i0}
+Dialogue: 0,0:23:22.76,0:23:24.30,Default,,0,0,0,,{\i1}Shit, that stings.{\i0}
+Dialogue: 0,0:23:24.39,0:23:26.02,Default,,0,0,0,,{\i1}Wait a second. Reagan?{\i0}
+Dialogue: 0,0:23:26.10,0:23:27.23,Default,,0,0,0,,{\i1}But… but you're dead.{\i0}
+Dialogue: 0,0:23:27.31,0:23:30.44,Default,,0,0,0,,{\i1}Yeah, and yet you still stalked me here.{\i0}
+Dialogue: 0,0:23:30.51,0:23:32.01,Default,,0,0,0,,{\i1}I mean, what is it gonna take?{\i0}
+Dialogue: 0,0:23:32.10,0:23:34.73,Default,,0,0,0,,{\i1}I was just trying to avoid{\i0}\N{\i1}being the bad guy.{\i0}
+Dialogue: 0,0:23:34.81,0:23:37.64,Default,,0,0,0,,{\i1}[dramatic music plays]{\i0}
+Dialogue: 0,0:23:37.72,0:23:40.14,Default,,0,0,0,,{\i1}And I guess I can see how that turned out.{\i0}
+Dialogue: 0,0:23:41.01,0:23:42.59,Default,,0,0,0,,{\i1}[powering down]{\i0}
+Dialogue: 0,0:23:43.10,0:23:45.06,Default,,0,0,0,,{\i1}What are you going to do to me?{\i0}
+Dialogue: 0,0:23:45.14,0:23:48.93,Default,,0,0,0,,{\i1}Well, I was going to erase{\i0}\N{\i1}every woman you've ever dated.{\i0}
+Dialogue: 0,0:23:49.01,0:23:54.76,Default,,0,0,0,,{\i1}No, not Chesty McThong{\i0}\N{\i1}and Bosoms Naturale and Nora Gag Reflex.{\i0}
+Dialogue: 0,0:23:54.85,0:23:59.18,Default,,0,0,0,,{\i1}But I've learned that sometimes{\i0}\N{\i1}the hard thing is the right thing.{\i0}
+Dialogue: 0,0:24:00.10,0:24:02.68,Default,,0,0,0,,{\i1}Rafe, I faked my death{\i0}\N{\i1}because you're a clingy psycho.{\i0}
+Dialogue: 0,0:24:02.76,0:24:06.68,Default,,0,0,0,,{\i1}No, that's not possible.{\i0}\N{\i1}I'm universally regarded as charming.{\i0}
+Dialogue: 0,0:24:06.76,0:24:10.18,Default,,0,0,0,,{\i1}You are a corny, regressive stereotype,{\i0}
+Dialogue: 0,0:24:10.26,0:24:14.59,Default,,0,0,0,,{\i1}and the only people who think you're cool{\i0}\N{\i1}are dads or people that didn't have dads.{\i0}
+Dialogue: 0,0:24:14.68,0:24:15.68,Default,,0,0,0,,{\i1}Damn, that is accurate.{\i0}
+Dialogue: 0,0:24:15.76,0:24:16.80,Default,,0,0,0,,{\i1}And more than that,{\i0}
+Dialogue: 0,0:24:16.89,0:24:20.47,Default,,0,0,0,,{\i1}I don't think that we have{\i0}\N{\i1}good sexual chemistry either!{\i0}
+Dialogue: 0,0:24:20.56,0:24:22.27,Default,,0,0,0,,{\i1}For a guy who's been{\i0}\N{\i1}with thousands of women,{\i0}
+Dialogue: 0,0:24:22.35,0:24:24.60,Default,,0,0,0,,{\i1}you really don't seem to know{\i0}\N{\i1}what you're doing down there!{\i0}
+Dialogue: 0,0:24:24.68,0:24:26.68,Default,,0,0,0,,{\i1}What is this, mind games?{\i0}
+Dialogue: 0,0:24:26.76,0:24:28.64,Default,,0,0,0,,{\i1}This is an honest conversation{\i0}\N{\i1}with a woman.{\i0}
+Dialogue: 0,0:24:28.72,0:24:31.18,Default,,0,0,0,,{\i1}Stop, it's torture!{\i0}
+Dialogue: 0,0:24:31.26,0:24:34.30,Default,,0,0,0,,{\i1}You know what?{\i0}\N{\i1}It's time that I did the right thing too.{\i0}
+Dialogue: 0,0:24:34.39,0:24:35.72,Default,,0,0,0,,{\i1}-[phone beeps]{\i0}\N{\i1}-Hello, Ann.{\i0}
+Dialogue: 0,0:24:35.81,0:24:38.14,Default,,0,0,0,,{\i1}I didn't die in a tuna net{\i0}\N{\i1}on{\i0}<span style="style2"> Deadliest Catch.{\i0}
+Dialogue: 0,0:24:38.22,0:24:40.22,Default,,0,0,0,,{\i1}I just didn't wanna see you anymore.{\i0}
+Dialogue: 0,0:24:40.31,0:24:42.56,Default,,0,0,0,,{\i1}Hello. Orgy Dome? It's Andre.{\i0}
+Dialogue: 0,0:24:42.64,0:24:45.77,Default,,0,0,0,,{\i1}I should have had the balls{\i0}\N{\i1}to end things with you face-to-face{\i0}
+Dialogue: 0,0:24:45.85,0:24:47.27,Default,,0,0,0,,{\i1}and ass-to-ass.{\i0}
+Dialogue: 0,0:24:47.35,0:24:51.85,Default,,0,0,0,,{\i1}[Myc] Hey, Rogan, why don't you ask Jamie{\i0}\N{\i1}to pull up a clip of me dumping your ass?{\i0}
+Dialogue: 0,0:24:51.93,0:24:54.60,Default,,0,0,0,,{\i1}Reagan, I'm sorry{\i0}\N{\i1}for picking Rafe over the team.{\i0}
+Dialogue: 0,0:24:54.68,0:24:56.14,Default,,0,0,0,,{\i1}I got caught up in the spy game,{\i0}
+Dialogue: 0,0:24:56.22,0:24:59.10,Default,,0,0,0,,{\i1}and, well, I guess{\i0}\N{\i1}I was just too damn good at it.{\i0}
+Dialogue: 0,0:24:59.18,0:25:00.93,Default,,0,0,0,,{\i1}Brett, you were terrible at it.{\i0}
+Dialogue: 0,0:25:01.01,0:25:04.05,Default,,0,0,0,,{\i1}But it's okay. I'm sorry{\i0}\N{\i1}for leaving you with that psycho.{\i0}
+Dialogue: 0,0:25:04.14,0:25:07.31,Default,,0,0,0,,{\i1}So, what do we do about him?{\i0}
+Dialogue: 0,0:25:07.39,0:25:09.72,Default,,0,0,0,,{\i1}I'll take it from here.{\i0}
+Dialogue: 0,0:25:09.81,0:25:12.89,Default,,0,0,0,,{\i1}-What are {\i0}<span style="style2">you{\i0}{\i1} doing here?{\i0}\N{\i1}-Something you said stuck with me, Reagan.{\i0}
+Dialogue: 0,0:25:12.97,0:25:15.93,Default,,0,0,0,,{\i1}You're right. Rafe and I {\i0}<span style="style2">are{\i0}{\i1} meant to be.{\i0}
+Dialogue: 0,0:25:16.01,0:25:19.30,Default,,0,0,0,,{\i1}SkullFinger?{\i0}\N{\i1}What are {\i0}<span style="style2">you{\i0}{\i1} going to do to me?{\i0}
+Dialogue: 0,0:25:19.39,0:25:20.93,Default,,0,0,0,,{\i1}Well, first of all,{\i0}
+Dialogue: 0,0:25:21.01,0:25:25.34,Default,,0,0,0,,{\i1}I'm going to use a solar-powered laser{\i0}\N{\i1}to burn off your testicles.{\i0}
+Dialogue: 0,0:25:25.43,0:25:26.39,Default,,0,0,0,,{\i1}And then?{\i0}
+Dialogue: 0,0:25:26.47,0:25:29.39,Default,,0,0,0,,{\i1}Uh, do you guys wanna get out of here{\i0}\N{\i1}before this gets weirder?{\i0}
+Dialogue: 0,0:25:29.47,0:25:30.97,Default,,0,0,0,,{\i1}-Immediately.{\i0}\N{\i1}-This is an abomination.{\i0}
+Dialogue: 0,0:25:31.06,0:25:34.64,Default,,0,0,0,,{\i1}-[Myc] I was already leaving.{\i0}\N{\i1}-I would like to stay and watch, actually.{\i0}
+Dialogue: 0,0:25:34.72,0:25:36.64,Default,,0,0,0,,{\i1}Guys, thanks{\i0}\N{\i1}for helping me out back there.{\i0}
+Dialogue: 0,0:25:36.72,0:25:39.18,Default,,0,0,0,,{\i1}I promise I will make it up to you{\i0}\N{\i1}when we get back to the--{\i0}
+Dialogue: 0,0:25:39.26,0:25:40.39,Default,,0,0,0,,{\i1}[tense music plays]{\i0}
+Dialogue: 0,0:25:40.47,0:25:42.55,Default,,0,0,0,,{\i1}-What are you doing here?{\i0}\N{\i1}-What are {\i0}<span style="style2">you{\i0}{\i1} doing here?{\i0}
+Dialogue: 0,0:25:42.64,0:25:44.06,Default,,0,0,0,,{\i1}-Well, I was just--{\i0}\N{\i1}-We were just--{\i0}
+Dialogue: 0,0:25:44.56,0:25:47.31,Default,,0,0,0,,{\i1}-We're taking the helicopter.{\i0}\N{\i1}-All righty, see you Monday.{\i0}
+Dialogue: 0,0:25:47.81,0:25:48.77,Default,,0,0,0,,{\i1}[rock music plays]{\i0}
+Dialogue: 0,0:25:48.85,0:25:51.23,Default,,0,0,0,,{\i1}[Brett] Should one of us have warned J.R.{\i0}\N{\i1}what he's about to--{\i0}
+Dialogue: 0,0:25:51.31,0:25:52.98,Default,,0,0,0,,{\i1}[Gigi] Who cares? We're off the clock.{\i0}
+Dialogue: 0,0:25:53.06,0:25:53.98,Default,,0,0,0,,{\i1}[J.R. screams]{\i0}
+Dialogue: 0,0:25:54.06,0:25:58.06,Default,,0,0,0,,{\i1}["Tacky Humalong"{\i0}\N{\i1}by Frank Mizen &amp; Chris Norton playing]{\i0}
